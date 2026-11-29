@@ -1026,17 +1026,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1795955407.8386965,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1795955423.1229239,
-  "https://www.bt.se/rss": 1795955738.7267416,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795955739.7422316,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795955740.7287254,
-  "https://vallentunanya.se/": 1795955740.942554,
-  "https://elfsborg.se/feed/": 1795955741.5746017,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1795955742.887198,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795955742.933328,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795955743.1450548,
-  "https://www.dexerto.com/pokemon/feed/": 1795955743.4507637
+  "https://eurocop.nu/rss.xml": 1795956049.0381048,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1795956064.242912,
+  "https://www.bt.se/rss": 1795956069.580881,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795956070.8341908,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795956072.134685,
+  "https://vallentunanya.se/": 1795956072.2434542,
+  "https://elfsborg.se/feed/": 1795956072.8904524,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1795956074.7171423,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795956080.7989132,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795956081.0102246,
+  "https://www.dexerto.com/pokemon/feed/": 1795956081.2333515
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
@@ -1135,6 +1135,10 @@
   "https://elfsborg.se/?p=71160"
  ],
  "https://bollsvenskan.se/feed/if-elfsborg": [
+  "https://bollsvenskan.se/nyhetsflode/?post_id=7e18b3ab-78cb-02d2-8b81-b57b6242755f",
+  "https://bollsvenskan.se/nyhetsflode/?post_id=a1900b69-b85b-d942-b6c5-c1b2b125ddc4",
+  "https://bollsvenskan.se/nyhetsflode/?post_id=18b19dcd-01e8-f2d8-f7c7-a5fb402ae3c7",
+  "https://bollsvenskan.se/nyhetsflode/?post_id=26db6119-1a77-38d5-5ad0-47ab4aed7bd4",
   "https://bollsvenskan.se/nyhetsflode/?post_id=37e6bd90-f6b6-c955-0b3b-96601985a36d",
   "https://bollsvenskan.se/nyhetsflode/?post_id=cfd2d1ee-9821-7fa3-6bf8-bb2ac2b19485",
   "https://bollsvenskan.se/nyhetsflode/?post_id=4f72559f-f68c-d9ff-582b-f666f56a8d2b",
