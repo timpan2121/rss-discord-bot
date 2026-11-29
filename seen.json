@@ -512,6 +512,7 @@
   "4e19a8f5-c8fb-49a0-813d-55a07ec445b9"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-16.15-brand-ljungby/",
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-13.11-trafikbrott-umea/",
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-12.11-ofredandeforargelse-boden/",
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-13.51-trafikolycka-nykoping/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-22.06-bedrageri-malmo/",
   "https://polisen.se/aktuellt/handelser/2026/november/20/20-november-22.00-ovrigt-vastra-gotalands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/20/20-november-22.00-ovrigt-hallands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/20/20-november-21.14-misshandel-grov-sodertalje/",
-  "https://polisen.se/aktuellt/handelser/2026/november/20/20-november-20.57-rattfylleri-salem/"
+  "https://polisen.se/aktuellt/handelser/2026/november/20/20-november-21.14-misshandel-grov-sodertalje/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2257",
@@ -1026,17 +1026,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1795968969.6227965,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1795968974.7662594,
-  "https://www.bt.se/rss": 1795969292.1356175,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795969294.3441758,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795969295.325324,
-  "https://vallentunanya.se/": 1795969295.3916824,
-  "https://elfsborg.se/feed/": 1795969296.142689,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1795969297.432359,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795969297.494568,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795969297.6372516,
-  "https://www.dexerto.com/pokemon/feed/": 1795969297.8592849
+  "https://eurocop.nu/rss.xml": 1795969603.1908221,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1795969609.2715473,
+  "https://www.bt.se/rss": 1795969614.9572482,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795969615.8883393,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795969618.5283556,
+  "https://vallentunanya.se/": 1795969618.6234276,
+  "https://elfsborg.se/feed/": 1795969619.3211126,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1795969620.6717362,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795969620.906135,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795969626.0170388,
+  "https://www.dexerto.com/pokemon/feed/": 1795969626.273822
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
