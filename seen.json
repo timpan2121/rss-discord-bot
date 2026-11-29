@@ -1014,6 +1014,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/20/20-november-21.14-misshandel-grov-sodertalje/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
+  "http://www.eurocop.nu/medlem/?n=2258",
   "http://www.eurocop.nu/medlem/?n=2257",
   "http://www.eurocop.nu/medlem/?s=0",
   "http://www.eurocop.nu/medlem/?n=2255",
@@ -1026,17 +1027,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1795972857.6029406,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1795972882.6775396,
-  "https://www.bt.se/rss": 1795973237.631915,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795973238.5320387,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795973239.3521435,
-  "https://vallentunanya.se/": 1795973239.7135284,
-  "https://elfsborg.se/feed/": 1795973240.297983,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1795973241.422245,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795973241.594854,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795973242.0002828,
-  "https://www.dexerto.com/pokemon/feed/": 1795973242.3078487
+  "https://eurocop.nu/rss.xml": 1795973547.1019013,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1795973562.9799204,
+  "https://www.bt.se/rss": 1795973569.3966243,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795973570.5430336,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795973571.601149,
+  "https://vallentunanya.se/": 1795973571.9497738,
+  "https://elfsborg.se/feed/": 1795973572.569824,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1795973573.6993897,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795973573.9489145,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795973574.3855493,
+  "https://www.dexerto.com/pokemon/feed/": 1795973574.7134075
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
