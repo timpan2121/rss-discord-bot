@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "5d2859b5-60dd-42d3-a78f-30b99dafef98",
   "77bd43ed-425f-4609-91f0-2a315745d8c0",
   "67322452-0da4-4230-b2f4-9339e19d2de6",
   "a6d0c9d6-c5a2-404f-b2dd-c288833696df",
@@ -508,8 +509,7 @@
   "b049dddb-c7cd-44de-84c8-d7bed0002f1c",
   "6d99aec3-ad3e-41aa-b01a-dec5c441e2f6",
   "b2e8f60f-1767-4678-8aff-b89f5fb71e9f",
-  "a496239a-cc46-4348-865a-950c54814b16",
-  "6b500b34-f514-4128-8720-78a7d6b9a9a8"
+  "a496239a-cc46-4348-865a-950c54814b16"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-00.45-olovlig-korning-vasteras/",
@@ -1028,15 +1028,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1795934929.4124534,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1795934975.7932389,
-  "https://www.bt.se/rss": 1795934986.9822023,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795934988.009849,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795934989.5338602,
-  "https://vallentunanya.se/": 1795934989.7765377,
-  "https://elfsborg.se/feed/": 1795934990.4076025,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1795934991.5984015,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795934991.825334,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795934992.0225573,
-  "https://www.dexerto.com/pokemon/feed/": 1795934992.2685149
+  "https://www.bt.se/rss": 1795935297.5593815,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1795935300.6321895,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1795935301.5865617,
+  "https://vallentunanya.se/": 1795935301.7432082,
+  "https://elfsborg.se/feed/": 1795935302.3497899,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1795935303.938065,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1795935304.0133996,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1795935304.1717792,
+  "https://www.dexerto.com/pokemon/feed/": 1795935304.3863323
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
