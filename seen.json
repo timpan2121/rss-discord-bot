@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "6621c320-8be8-470a-8da4-808d005af306",
   "131add16-09aa-4c00-a9eb-7cc7b71029e1",
   "58823ad5-fe2f-4740-ba5f-b702e425aa7b",
   "85060334-3dc5-48f8-b3c6-e2d8a2698dee",
@@ -508,10 +509,10 @@
   "728ccc1b-f6a9-4690-bf9e-a9334cbe839d",
   "92f933b3-788b-478b-b22e-74ff8f9cf195",
   "0944310e-385b-41a5-a119-2555b7855796",
-  "d61288a7-c763-4fcf-acab-ef5d621eb66a",
-  "329ba251-d89a-42da-86db-081a660a452d"
+  "d61288a7-c763-4fcf-acab-ef5d621eb66a"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-12.50-trafikolycka-harnosand/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-12.39-misshandel-grov-gallivare/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-12.16-trafikkontroll-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-10.01-ran-goteborg/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-10.51-brand-karlshamn/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-09.37-trafikolycka-singel-skelleftea/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-09.42-rattfylleri-mjolby/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-10.27-trafikolycka-singel-tranas/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-05.01-misshandel-hudiksvall/"
+  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-10.27-trafikolycka-singel-tranas/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796037492.0743096,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796037517.8073666,
-  "https://www.bt.se/rss": 1796040653.247058,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796040654.029803,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796040654.8624883,
-  "https://vallentunanya.se/": 1796040655.1461418,
-  "https://elfsborg.se/feed/": 1796040655.6810281,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796040656.7443142,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796040656.9606378,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796040657.3429725,
-  "https://www.dexerto.com/pokemon/feed/": 1796040657.5779986
+  "https://www.bt.se/rss": 1796040962.7379081,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796040965.0186985,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796040966.9282355,
+  "https://vallentunanya.se/": 1796040967.2653568,
+  "https://elfsborg.se/feed/": 1796040967.8185656,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796040968.839918,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796040968.9567888,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796040969.291458,
+  "https://www.dexerto.com/pokemon/feed/": 1796040969.5069385
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
