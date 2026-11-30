@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "f9cc319b-b4e1-48c1-92b7-c5589d5443f2",
   "5b08d9eb-f8fc-41a6-b8ce-5e5b1c81c90b",
   "0e8385c1-985f-436a-a155-7378b29f49a6",
   "8ec91a4c-1e4b-4484-9ac4-cf2f226ee0f9",
@@ -508,8 +509,7 @@
   "2eb16bba-950c-4515-bac7-ca768e5a1ed8",
   "69b08a7c-555a-42e9-8bac-417e412007a7",
   "42b9233f-3888-417b-b3fc-2fec2c18c94e",
-  "e468de12-3fb7-4a2a-abda-d370db0cfdf2",
-  "f25a1382-0668-4525-9fea-6af386c7a1f4"
+  "e468de12-3fb7-4a2a-abda-d370db0cfdf2"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-15.30-trafikolycka-alvdalen/",
@@ -1027,19 +1027,20 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1796048829.0035124,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796048840.5029268,
-  "https://www.bt.se/rss": 1796052296.5688372,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796052297.424914,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796052298.2790828,
-  "https://vallentunanya.se/": 1796052298.4739795,
-  "https://elfsborg.se/feed/": 1796052299.0008044,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796052300.136711,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796052300.2646878,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796052300.6092832,
-  "https://www.dexerto.com/pokemon/feed/": 1796052300.856352
+  "https://eurocop.nu/rss.xml": 1796052606.121586,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796052631.169149,
+  "https://www.bt.se/rss": 1796052660.2170084,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796052662.2528877,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796052663.296813,
+  "https://vallentunanya.se/": 1796052664.7399027,
+  "https://elfsborg.se/feed/": 1796052665.2793756,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796052666.3873844,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796052666.6695006,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796052667.057531,
+  "https://www.dexerto.com/pokemon/feed/": 1796052667.3657818
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
+  "https://www.mitti.se/nyheter/efter-mjolkkampanjen--linnea-17-blir-igenkand-pa-stan-6.3.397205.5a3f977b96",
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
   "https://www.mitti.se/nyheter/fran-strang-fasta-till-mys-julkalendrar-och-stress-6.3.396851.a7f7a8bfa6",
   "https://www.mitti.se/nyheter/darfor-drojer-nya-sopkarlen-6.3.397337.028b67a283",
