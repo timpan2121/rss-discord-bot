@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "19daa216-3d0a-4bb6-ab16-9ec40a7591c1",
   "cf743d10-a516-4e6f-8ace-7059d23a938a",
   "f2636729-0898-42fb-bd98-007187e424c5",
   "f70aa287-3370-4459-ae23-dc11c33fd2d2",
@@ -508,10 +509,10 @@
   "2de3f413-8856-485a-b917-1bc613d082d8",
   "ff9da42b-897a-4760-8bf8-3f4fad6c005c",
   "7742838c-89e0-4d65-aacd-1697bc88b942",
-  "43691ba4-042e-4685-a5e0-90ab2259ca7d",
-  "addb42a5-c422-439e-b9ae-feba657c4aab"
+  "43691ba4-042e-4685-a5e0-90ab2259ca7d"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-19.52-bedrageri-sundsvall/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-17.59-trafikolycka-karlskrona/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-18.28-trafikolycka-uddevalla/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-17.59-fylleri-sundsvall/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-20.06-trafikbrott-gotlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-21.15-trafikolycka-alvesta/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-20.26-trafikolycka-singel-bjuv/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.14-bedrageri-sigtuna/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.19-stoldinbrott-malmo/"
+  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.14-bedrageri-sigtuna/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796064051.4450703,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796064061.9372094,
-  "https://www.bt.se/rss": 1796064685.5936677,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796064686.300624,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796064687.1323044,
-  "https://vallentunanya.se/": 1796064687.524669,
-  "https://elfsborg.se/feed/": 1796064688.1909864,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796064689.320415,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796064689.9427342,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796064690.633022,
-  "https://www.dexerto.com/pokemon/feed/": 1796064691.0498276
+  "https://www.bt.se/rss": 1796064996.3939316,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796064998.574067,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796065000.8607094,
+  "https://vallentunanya.se/": 1796065001.1162283,
+  "https://elfsborg.se/feed/": 1796065002.0705986,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796065003.1097689,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796065003.3950653,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796065003.829993,
+  "https://www.dexerto.com/pokemon/feed/": 1796065004.1504624
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/har-tar-stammisarna-farval-av-klassiska-konditoriet-6.3.399472.e11f6dfcdd",
