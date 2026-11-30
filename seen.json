@@ -512,6 +512,9 @@
   "18742557-07c0-4cb6-8a78-3740a656a612"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-07.38-sammanfattning-natt-jonkopings-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-07.38-sammanfattning-natt-ostergotlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-07.38-sammanfattning-natt-sodermanlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-07.30-sammanfattning-natt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-07.29-sammanfattning-natt-vasterbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-07.28-sammanfattning-natt-vasternorrlands-lan/",
@@ -1008,10 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-01.12-stoldinbrott-stockholm/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-08.00-sammanfattning-natt-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-23.04-olovlig-korning-ljusdal/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-07.20-sammanfattning-natt-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-07.00-sammanfattning-natt-hallands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-07.44-sammanfattning-natt-jonkopings-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-07.44-sammanfattning-natt-ostergotlands-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-07.20-sammanfattning-natt-vasterbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796018713.3199914,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796018718.953845,
-  "https://www.bt.se/rss": 1796020600.8931127,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796020601.6164918,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796020602.3153574,
-  "https://vallentunanya.se/": 1796020602.4267979,
-  "https://elfsborg.se/feed/": 1796020602.997888,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796020603.9593728,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796020604.040159,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796020604.3231595,
-  "https://www.dexerto.com/pokemon/feed/": 1796020604.5411382
+  "https://www.bt.se/rss": 1796020908.7235527,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796020909.461645,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796020913.8920612,
+  "https://vallentunanya.se/": 1796020913.9954467,
+  "https://elfsborg.se/feed/": 1796020914.65812,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796020915.588966,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796020915.6494193,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796020915.8790128,
+  "https://www.dexerto.com/pokemon/feed/": 1796020916.0864964
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
