@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "5b08d9eb-f8fc-41a6-b8ce-5e5b1c81c90b",
   "0e8385c1-985f-436a-a155-7378b29f49a6",
   "8ec91a4c-1e4b-4484-9ac4-cf2f226ee0f9",
   "6f414c0c-1317-4e64-8347-4fd6790ffda2",
@@ -508,8 +509,7 @@
   "69b08a7c-555a-42e9-8bac-417e412007a7",
   "42b9233f-3888-417b-b3fc-2fec2c18c94e",
   "e468de12-3fb7-4a2a-abda-d370db0cfdf2",
-  "f25a1382-0668-4525-9fea-6af386c7a1f4",
-  "da42e270-5dbd-4685-bdbf-86d9d94c4566"
+  "f25a1382-0668-4525-9fea-6af386c7a1f4"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-15.30-trafikolycka-alvdalen/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796048829.0035124,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796048840.5029268,
-  "https://www.bt.se/rss": 1796051363.4081142,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796051364.2803736,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796051365.0378509,
-  "https://vallentunanya.se/": 1796051365.3781192,
-  "https://elfsborg.se/feed/": 1796051366.027734,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796051367.0984933,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796051367.237733,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796051367.5553002,
-  "https://www.dexerto.com/pokemon/feed/": 1796051367.815687
+  "https://www.bt.se/rss": 1796051673.151467,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796051675.4955351,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796051676.3514557,
+  "https://vallentunanya.se/": 1796051676.5518012,
+  "https://elfsborg.se/feed/": 1796051678.9212077,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796051679.968967,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796051680.0963523,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796051680.5515404,
+  "https://www.dexerto.com/pokemon/feed/": 1796051680.793674
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
@@ -1062,6 +1062,7 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/mc-forare-korde-med-anfetamin-i-kroppen-doms/5235",
   "https://vallentunanya.se/nyheter/pengaregn-over-vallentuna-under-2026/5234",
   "https://vallentunanya.se/nyheter/vallentuna-saljer-mark-for-44-radhus/5231",
   "https://vallentunanya.se/nyheter/gomde-115-kg-cannabis-och-hagelbossa/5230",
