@@ -10,6 +10,8 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "8e7e14b4-1cf3-4351-829c-1d7d2900217c",
+  "4734dda7-0720-417b-a674-405d28b5b52e",
   "71dcb19f-9364-44ba-a224-f9dca98fc9d1",
   "f9cc319b-b4e1-48c1-92b7-c5589d5443f2",
   "5b08d9eb-f8fc-41a6-b8ce-5e5b1c81c90b",
@@ -507,9 +509,7 @@
   "49689e07-100d-4928-b8f0-6d819a01cea4",
   "042c8ce5-44e4-4078-b7f1-a527249460a1",
   "7191d26a-bc4a-4d84-890e-a6d4366c39b6",
-  "2eb16bba-950c-4515-bac7-ca768e5a1ed8",
-  "69b08a7c-555a-42e9-8bac-417e412007a7",
-  "42b9233f-3888-417b-b3fc-2fec2c18c94e"
+  "2eb16bba-950c-4515-bac7-ca768e5a1ed8"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-15.30-brand-nordanstig/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796052606.121586,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796052631.169149,
-  "https://www.bt.se/rss": 1796053595.5718513,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796053596.399308,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796053598.768668,
-  "https://vallentunanya.se/": 1796053598.9519944,
-  "https://elfsborg.se/feed/": 1796053599.4850073,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796053600.5777705,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796053600.7082937,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796053601.0589318,
-  "https://www.dexerto.com/pokemon/feed/": 1796053601.3541305
+  "https://www.bt.se/rss": 1796053907.0176728,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796053910.770891,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796053911.5595365,
+  "https://vallentunanya.se/": 1796053911.7942803,
+  "https://elfsborg.se/feed/": 1796053912.4278316,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796053913.4837832,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796053913.698933,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796053914.0636928,
+  "https://www.dexerto.com/pokemon/feed/": 1796053914.2937958
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/efter-mjolkkampanjen--linnea-17-blir-igenkand-pa-stan-6.3.397205.5a3f977b96",
