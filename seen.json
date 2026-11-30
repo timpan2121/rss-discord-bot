@@ -10,6 +10,8 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "1fe6350b-3385-4733-9469-53d658c82bde",
+  "dba7be54-a4dd-4691-9340-33d1b23e435e",
   "366f1f3f-e596-491b-a123-fc248178123f",
   "74ef41c5-6282-4fbe-a4c7-2ca6a273a67e",
   "27a63197-d31d-4d8e-a45c-eb6e083e6a21",
@@ -507,9 +509,7 @@
   "5612ec9a-6d50-4fc0-8cc0-bf004149c80c",
   "b3781e22-4150-40d3-bb55-1cd7f7869740",
   "a6ccdcb6-05bc-44fd-8baf-2519ee966ccd",
-  "537bc862-9062-4e9a-a049-a5c67de502fd",
-  "46eeeaad-747f-41a3-a4c7-b91561046cfa",
-  "8037732e-5321-4f4f-8a36-656a8bf31b8b"
+  "537bc862-9062-4e9a-a049-a5c67de502fd"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-09.31-trafikolycka-skelleftea/",
@@ -1027,17 +1027,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1796026228.7863379,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796026248.1754136,
-  "https://www.bt.se/rss": 1796029667.87533,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796029668.6658165,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796029670.5487177,
-  "https://vallentunanya.se/": 1796029670.6606853,
-  "https://elfsborg.se/feed/": 1796029671.3403804,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796029672.2700965,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796029672.322904,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796029672.5791147,
-  "https://www.dexerto.com/pokemon/feed/": 1796029672.8115482
+  "https://eurocop.nu/rss.xml": 1796029977.5465682,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796029996.7636886,
+  "https://www.bt.se/rss": 1796030006.7069116,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796030012.7319233,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796030013.512171,
+  "https://vallentunanya.se/": 1796030013.6866717,
+  "https://elfsborg.se/feed/": 1796030014.1927073,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796030015.1833775,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796030015.2855608,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796030015.626993,
+  "https://www.dexerto.com/pokemon/feed/": 1796030015.9190495
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/roslagsbanan-vill-bygga-ut-pa-douglas-mark-6.3.398112.8d00652e9b",
