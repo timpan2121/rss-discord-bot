@@ -10,6 +10,12 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "f2636729-0898-42fb-bd98-007187e424c5",
+  "f70aa287-3370-4459-ae23-dc11c33fd2d2",
+  "530199c5-c8a2-4ab1-8ec0-15f2e84e3b74",
+  "f10ba613-bc26-4e07-bb0f-4aab19fa1b02",
+  "8b1b5e1c-712d-4908-a605-e0260578dc68",
+  "0c07ddcb-fed8-4b2e-a9c0-387f7e2d3060",
   "520d7af1-f39c-4ae2-aced-95450760d7e6",
   "331d0dbc-d72a-4a8b-8d69-38f0e136c798",
   "02468401-ee80-4230-90d5-444c8ee4fb17",
@@ -503,15 +509,10 @@
   "7742838c-89e0-4d65-aacd-1697bc88b942",
   "43691ba4-042e-4685-a5e0-90ab2259ca7d",
   "addb42a5-c422-439e-b9ae-feba657c4aab",
-  "e3b2a7fa-1936-4268-9b39-ae8d56d8c772",
-  "8535749c-edbb-43c6-a992-c409ce8df401",
-  "f56b5993-8388-4003-9ab3-f9ffa02d7693",
-  "aeebdeaa-11f4-4238-8e22-51045c2754d3",
-  "96ddac0f-2b03-45c7-8609-f08656f99945",
-  "7eac776d-3536-4270-bab5-3a07b0e01c54",
-  "49689e07-100d-4928-b8f0-6d819a01cea4"
+  "e3b2a7fa-1936-4268-9b39-ae8d56d8c772"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-18.28-trafikolycka-uddevalla/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-17.59-fylleri-sundsvall/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-17.27-rattfylleri-hultsfred/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-17.52-trafikolycka-sundsvall/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-20.26-trafikolycka-singel-bjuv/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.14-bedrageri-sigtuna/",
   "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.19-stoldinbrott-malmo/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.37-trafikolycka-vilt-almhult/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-15.58-kontroll-malmo/"
+  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-18.37-trafikolycka-vilt-almhult/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796060235.9877968,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796060246.8727229,
-  "https://www.bt.se/rss": 1796061496.961349,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796061497.6917646,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796061498.4121373,
-  "https://vallentunanya.se/": 1796061498.6911514,
-  "https://elfsborg.se/feed/": 1796061499.367021,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796061500.3947926,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796061500.7035036,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796061501.1473203,
-  "https://www.dexerto.com/pokemon/feed/": 1796061501.4553633
+  "https://www.bt.se/rss": 1796061806.5763338,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796061815.472914,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796061817.570205,
+  "https://vallentunanya.se/": 1796061817.775092,
+  "https://elfsborg.se/feed/": 1796061818.3213708,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796061819.4759388,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796061819.8922052,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796061821.995926,
+  "https://www.dexerto.com/pokemon/feed/": 1796061822.302653
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/har-tar-stammisarna-farval-av-klassiska-konditoriet-6.3.399472.e11f6dfcdd",
