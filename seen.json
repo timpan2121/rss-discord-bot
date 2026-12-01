@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "a038352d-5d17-4186-b8eb-bbf1a7c6995e",
   "5c449d94-d634-49ac-a8be-65ed53d1b2bc",
   "bdf46c70-3b37-4e9d-96a2-d73e8c033d08",
   "ccbf433f-1cf3-404c-b41a-2ee8a1c538ea",
@@ -508,8 +509,7 @@
   "3b9bb5e9-b1da-459d-9afa-a6cfff8197de",
   "8422be5e-a33b-48cc-99bb-18e1cbbae07d",
   "3c62d1c8-6394-4315-972c-7aa11be59966",
-  "fc37c1bf-d367-4b9f-9f5c-e4bd57a6bef1",
-  "553746cd-8978-4075-bad6-29af996bc990"
+  "fc37c1bf-d367-4b9f-9f5c-e4bd57a6bef1"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-19.33-fylleri-sundsvall/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796150698.7775795,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796150718.5739436,
-  "https://www.bt.se/rss": 1796151993.7289464,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796151994.6306744,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796151995.5814743,
-  "https://vallentunanya.se/": 1796151995.766355,
-  "https://elfsborg.se/feed/": 1796151996.3925102,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796151997.4778457,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796151997.7068245,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796151997.9892824,
-  "https://www.dexerto.com/pokemon/feed/": 1796151998.2831082
+  "https://www.bt.se/rss": 1796152303.9642045,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796152306.047114,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796152307.0133057,
+  "https://vallentunanya.se/": 1796152307.4699347,
+  "https://elfsborg.se/feed/": 1796152308.1931345,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796152309.2881598,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796152309.520515,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796152309.7448814,
+  "https://www.dexerto.com/pokemon/feed/": 1796152310.0692832
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/jarfallas-basta-utsikt--fran-barkarby-till-kallhall-6.3.397996.cbc3bb84bc",
