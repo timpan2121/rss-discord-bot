@@ -512,6 +512,11 @@
   "5cfc8115-ea63-46c7-9c7d-394562c5469c"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.00-sammanfattning-natt-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.00-sammanfattning-natt-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.00-sammanfattning-natt-varmlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.00-sammanfattning-natt-hallands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.00-sammanfattning-natt-vastra-gotalands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-03.16-morddrap-forsok-landskrona/",
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-00.10-morddrap-forsok-staffanstorp/",
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-20.18-misshandel-grov-vasteras/",
@@ -1006,12 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.07-sammanfattning-natt-dalarnas-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.07-sammanfattning-natt-varmlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-02.43-skadegorelse-lund/",
-  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.15-sammanfattning-natt-norrbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-23.24-misshandel-kristianstad/",
-  "https://polisen.se/aktuellt/handelser/2026/november/21/21-november-22.11-misshandel-vaxjo/",
-  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.00-sammanfattning-natt-hallands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.00-sammanfattning-natt-vastra-gotalands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-02.17-rattfylleri-hultsfred/"
+  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.15-sammanfattning-natt-norrbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796101991.7991545,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796101992.7719138,
-  "https://www.bt.se/rss": 1796104773.9137456,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796104774.550306,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796104775.188363,
-  "https://vallentunanya.se/": 1796104775.3957736,
-  "https://elfsborg.se/feed/": 1796104775.9194646,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796104776.792785,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796104776.9418159,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796104777.3720508,
-  "https://www.dexerto.com/pokemon/feed/": 1796104777.6461117
+  "https://www.bt.se/rss": 1796105082.131548,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796105083.1203537,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796105090.9422462,
+  "https://vallentunanya.se/": 1796105091.341584,
+  "https://elfsborg.se/feed/": 1796105092.2235086,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796105093.2473965,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796105093.303692,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796105093.751999,
+  "https://www.dexerto.com/pokemon/feed/": 1796105093.967198
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/har-tar-stammisarna-farval-av-klassiska-konditoriet-6.3.399472.e11f6dfcdd",
