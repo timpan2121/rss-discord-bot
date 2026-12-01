@@ -10,6 +10,8 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "43e85294-db7f-433c-a4dd-21b578e23f3d",
+  "10ea5038-8be3-46a7-b4ca-35b3552a3989",
   "26862589-7754-4ca9-af8b-4c96841c3894",
   "b70017ee-cb29-45f2-a168-9c25f708e863",
   "82681ebb-4c1e-4c38-9e91-0fa679c74a35",
@@ -507,9 +509,7 @@
   "05a57496-ffdb-4674-9a6e-559a64550202",
   "5cfc8115-ea63-46c7-9c7d-394562c5469c",
   "bd327d72-f3a0-4df3-aec5-d1ef606267ad",
-  "903b1518-39de-403b-963d-83b8279e113a",
-  "62392f67-854a-412c-b431-8538c00b39b6",
-  "86a2aefd-ceda-44e7-a0e7-e17f3649751a"
+  "903b1518-39de-403b-963d-83b8279e113a"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/november/30/30-november-20.18-misshandel-grov-vasteras/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796098262.5463123,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796098277.9394112,
-  "https://www.bt.se/rss": 1796099208.145579,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796099208.7831771,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796099209.6315458,
-  "https://vallentunanya.se/": 1796099209.7613916,
-  "https://elfsborg.se/feed/": 1796099210.2908106,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796099211.1690774,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796099211.2371728,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796099211.5600774,
-  "https://www.dexerto.com/pokemon/feed/": 1796099211.8253813
+  "https://www.bt.se/rss": 1796099516.131127,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796099519.1265795,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796099519.740721,
+  "https://vallentunanya.se/": 1796099519.9109292,
+  "https://elfsborg.se/feed/": 1796099520.5441885,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796099521.61693,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796099522.0433497,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796099522.410081,
+  "https://www.dexerto.com/pokemon/feed/": 1796099522.7224784
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/har-tar-stammisarna-farval-av-klassiska-konditoriet-6.3.399472.e11f6dfcdd",
