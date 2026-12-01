@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "5c43f7b9-ea08-4163-86f8-56a5be544291",
   "efffa669-7f5d-4b9f-93fe-9beb07a27579",
   "edcc52ab-fd50-48bf-92e4-172fe3011f81",
   "39c6acf4-779b-4e7f-942c-c2d565f30743",
@@ -508,8 +509,7 @@
   "464d32e6-f525-40cd-84d6-ed6544cf5c13",
   "54d70205-f511-4bc6-8ac2-cdfca9e56232",
   "171644d1-0db9-4f23-b1b2-373698b0293c",
-  "068bdf8f-5e15-493d-a171-5d48574a6f3b",
-  "639defcd-1478-4dd2-a5e6-52dbf5625a75"
+  "068bdf8f-5e15-493d-a171-5d48574a6f3b"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.44-stoldinbrott-uppsala/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796109439.531445,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796109440.4219117,
-  "https://www.bt.se/rss": 1796111916.0738046,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796111917.900034,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796111918.6297216,
-  "https://vallentunanya.se/": 1796111918.7200887,
-  "https://elfsborg.se/feed/": 1796111919.2257035,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796111920.263165,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796111920.3382459,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796111920.6837065,
-  "https://www.dexerto.com/pokemon/feed/": 1796111920.9305315
+  "https://www.bt.se/rss": 1796112225.2100608,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796112227.0627036,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796112227.948928,
+  "https://vallentunanya.se/": 1796112228.1095223,
+  "https://elfsborg.se/feed/": 1796112228.61931,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796112229.5673964,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796112229.6233125,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796112230.0077403,
+  "https://www.dexerto.com/pokemon/feed/": 1796112230.2759407
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/har-tar-stammisarna-farval-av-klassiska-konditoriet-6.3.399472.e11f6dfcdd",
