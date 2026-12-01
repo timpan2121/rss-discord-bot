@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "8aa01563-e097-4d81-8ce6-37ed548485a6",
   "0ade1831-95d6-4526-98b4-f9358deb6d24",
   "d0f6fce8-b8a5-4a2c-8c4d-c727f51b342e",
   "127bf0f4-3bec-4da9-b003-0f2bbb50f2cd",
@@ -508,8 +509,7 @@
   "8210b889-2478-4b46-bbbd-bf38ff6747d5",
   "6cefc6d7-b2cc-49a5-81a0-57cbfb41eca5",
   "11fc2f8d-8f67-42d0-b018-175676f4341f",
-  "88576e21-afbc-4e78-bfd6-aea566317c9d",
-  "70d2f0cc-afc9-4f8c-99be-bb72090b8ac8"
+  "88576e21-afbc-4e78-bfd6-aea566317c9d"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-15.54-trafikolycka-falun/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796135517.7556994,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796135542.4623606,
-  "https://www.bt.se/rss": 1796138674.5904322,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796138675.414211,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796138676.2452047,
-  "https://vallentunanya.se/": 1796138676.3366764,
-  "https://elfsborg.se/feed/": 1796138676.9769223,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796138678.0386147,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796138678.1635492,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796138678.4844198,
-  "https://www.dexerto.com/pokemon/feed/": 1796138678.789254
+  "https://www.bt.se/rss": 1796138984.3990188,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796138986.3794925,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796138987.3576884,
+  "https://vallentunanya.se/": 1796138987.9544644,
+  "https://elfsborg.se/feed/": 1796138988.824308,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796138989.8611755,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796138990.342608,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796138990.7004445,
+  "https://www.dexerto.com/pokemon/feed/": 1796138991.05133
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/nar-vallentuna-var-en-bondby-6.3.398397.00eb95be63",
