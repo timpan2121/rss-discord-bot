@@ -90,7 +90,10 @@
     "color": "#00427a",
     "url": "https://bollsvenskan.se/feed/if-elfsborg",
     "webhook_secret": "WEBHOOK_ELFSBORG",
-    "avatar": "avatars/bollsvenskan.png"
+    "avatar": "avatars/bollsvenskan.png",
+    "keywords": [
+      "elfsborg"
+    ]
   },
   {
     "name": "PokeBeach",
