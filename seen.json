@@ -512,6 +512,7 @@
   "05a57496-ffdb-4674-9a6e-559a64550202"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.03-trafikolycka-hudiksvall/",
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-03.24-olaga-hot-stockholm/",
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-04.37-trafikolycka-vilt-kinda/",
   "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-07.00-sammanfattning-natt-orebro-lan/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.37-sammanfattning-natt-sodermanlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.17-sammanfattning-natt-vasterbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.07-sammanfattning-natt-orebro-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.07-sammanfattning-natt-dalarnas-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.07-sammanfattning-natt-varmlands-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/november/22/22-november-07.07-sammanfattning-natt-dalarnas-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796105706.8851845,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796105711.5244217,
-  "https://www.bt.se/rss": 1796106331.8629575,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796106332.550464,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796106334.6129787,
-  "https://vallentunanya.se/": 1796106334.8827875,
-  "https://elfsborg.se/feed/": 1796106335.4239814,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796106336.281868,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796106336.3516479,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796106337.0091121,
-  "https://www.dexerto.com/pokemon/feed/": 1796106337.2537515
+  "https://www.bt.se/rss": 1796106641.4742513,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796106642.6318321,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796106644.8806376,
+  "https://vallentunanya.se/": 1796106645.1155179,
+  "https://elfsborg.se/feed/": 1796106645.6478753,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796106646.5834734,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796106646.6531422,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796106646.9748743,
+  "https://www.dexerto.com/pokemon/feed/": 1796106647.1963577
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "https://www.mitti.se/nyheter/har-tar-stammisarna-farval-av-klassiska-konditoriet-6.3.399472.e11f6dfcdd",
