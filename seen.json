@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "953a835c-7f39-4a17-a18b-6ed477071cfe",
   "b804b39e-93e1-4839-a7cc-22a173193528",
   "c2559b0e-7819-428d-abb6-5f0b962fd3d7",
   "7909bf8d-20ef-41a4-b4c9-884c6cdaa699",
@@ -508,10 +509,12 @@
   "6932b630-9ad6-4124-8ccb-b8c311fae102",
   "3dd9a8e3-c86a-4e04-8a75-ae7b0a773ae0",
   "9cf55ae9-da34-4610-af91-35f2b707a2fa",
-  "d933145c-fb23-4f30-8f77-3696b5fcd2da",
-  "79db40fe-f93f-4e12-a3cd-96f8d834bcf6"
+  "d933145c-fb23-4f30-8f77-3696b5fcd2da"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.56-information-jonkopings-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.56-information-ostergotlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.53-information-sodermanlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.10-brand-malmo/",
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.26-sammanfattning-natt-ostergotlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.26-sammanfattning-natt-sodermanlands-lan/",
@@ -1008,10 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-17.33-trafikhinder-umea/",
   "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-15.02-bedrageri-stockholm/",
   "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-12.58-inbrott-sodertalje/",
-  "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-13.37-trafikolycka-personskada-botkyrka/",
-  "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-14.06-valdhot-mot-tjansteman-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-13.25-narkotikabrott-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-17.02-trafikolycka-odeshog/"
+  "https://polisen.se/aktuellt/handelser/2026/november/23/23-november-13.37-trafikolycka-personskada-botkyrka/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,17 +1029,18 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796192050.0684533,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796192050.796156,
-  "https://www.bt.se/rss": 1796194567.2602227,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796194568.8032446,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796194569.4853115,
-  "https://vallentunanya.se/": 1796194569.727482,
-  "https://elfsborg.se/feed/": 1796194570.289853,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796194571.0423727,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796194571.1887064,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796194571.5269427,
-  "https://www.dexerto.com/pokemon/feed/": 1796194571.7425094
+  "https://www.bt.se/rss": 1796194875.5588849,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796194877.4819274,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796194881.6594884,
+  "https://vallentunanya.se/": 1796194883.0625813,
+  "https://elfsborg.se/feed/": 1796194883.5617032,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796194884.4161713,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796194884.5115366,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796194884.8368695,
+  "https://www.dexerto.com/pokemon/feed/": 1796194890.4303799
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
+  "https://www.mitti.se/nyheter/forseningar-efter-tidigare-stopp-pa-grona-linjen-6.3.399617.4b16124a92",
   "https://www.mitti.se/nyheter/stopp-pa-grona-linjen-6.3.399617.4b16124a92",
   "https://www.mitti.se/nyheter/aklagarna-vill-at-de-stora-knarkhandlarna-6.3.398613.7cfaaae03f",
   "https://www.mitti.se/nyheter/jarfallas-basta-utsikt--fran-barkarby-till-kallhall-6.3.397996.cbc3bb84bc",
