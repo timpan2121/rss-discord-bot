@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "7bf6745e-a994-4fa5-a9ff-4de3c430da21",
   "d56417e6-6431-4695-b268-68643fe53dd1",
   "8e58763c-9df1-4ff0-b00c-7f33fc5975d8",
   "378ec84e-8564-4fb3-9736-108cecead8d0",
@@ -508,8 +509,7 @@
   "59c8a44c-e5b1-446e-9d7d-49fefa412d01",
   "d0d59119-0806-44da-8640-762897d1f313",
   "9650ecad-0106-441e-b55c-6ea22fc626ff",
-  "383b9b0c-fa32-4dfe-b455-6cc27fa4a868",
-  "d94e2c5f-4d2d-41f7-a447-ecb69ef67237"
+  "383b9b0c-fa32-4dfe-b455-6cc27fa4a868"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-07.56-information-jonkopings-lan/",
@@ -1029,17 +1029,19 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796195813.577188,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796195823.4714403,
-  "https://www.bt.se/rss": 1796198290.6336377,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796198292.397796,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796198292.945411,
-  "https://vallentunanya.se/": 1796198293.2962246,
-  "https://elfsborg.se/feed/": 1796198293.6855865,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796198294.5290585,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796198294.6005297,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796198294.9667127,
-  "https://www.dexerto.com/pokemon/feed/": 1796198295.4291859
+  "https://www.bt.se/rss": 1796198599.2659736,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796198601.146163,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796198601.956891,
+  "https://vallentunanya.se/": 1796198605.1015997,
+  "https://elfsborg.se/feed/": 1796198605.5155284,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796198606.3487468,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796198606.485225,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796198606.831889,
+  "https://www.dexerto.com/pokemon/feed/": 1796198607.108792
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
+  "bb603373-9902-5ede-959f-821fa09991b2",
+  "1c9e05d5-06b3-523b-837d-4a22eb45bca6",
   "https://www.mitti.se/nyheter/forseningar-efter-tidigare-stopp-pa-grona-linjen-6.3.399617.4b16124a92",
   "https://www.mitti.se/nyheter/stopp-pa-grona-linjen-6.3.399617.4b16124a92",
   "https://www.mitti.se/nyheter/aklagarna-vill-at-de-stora-knarkhandlarna-6.3.398613.7cfaaae03f",
