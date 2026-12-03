@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796282283.6770105,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796282297.5010881,
-  "https://www.bt.se/rss": 1796283229.8417866,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796283230.4457884,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796283231.6117315,
-  "https://vallentunanya.se/": 1796283232.454575,
-  "https://elfsborg.se/feed/": 1796283237.792379,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796283239.9405866,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796283240.0976965,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796283240.4975033,
-  "https://www.dexerto.com/pokemon/feed/": 1796283240.7342002
+  "https://www.bt.se/rss": 1796283545.4744692,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796283546.178678,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796283546.8509521,
+  "https://vallentunanya.se/": 1796283547.6195269,
+  "https://elfsborg.se/feed/": 1796283552.7621996,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796283553.591432,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796283553.7369864,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796283554.1137326,
+  "https://www.dexerto.com/pokemon/feed/": 1796283554.3363001
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "bb603373-9902-5ede-959f-821fa09991b2",
@@ -1071,6 +1071,9 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/vma-testas-i-telefonen-paa-maandag/5247",
+  "https://vallentunanya.se/nyheter/nya-parkeringsregler-vid-karlslundsskolan/5246",
+  "https://vallentunanya.se/sport/veteranerna-visade-vagen/5243",
   "https://vallentunanya.se/nyheter/sista-koppen-paa-kondiset/5244",
   "https://vallentunanya.se/sport/det-kravs-mer-an-bollen-i-korgen/5242",
   "https://vallentunanya.se/nyheter/nu-tar-nya-lss-boendet-form/5240",
