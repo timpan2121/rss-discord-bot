@@ -512,6 +512,13 @@
   "d872bed0-88c0-4cb9-8a5c-b83519160fdb"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.20-sammanfattning-natt-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.21-sammanfattning-natt-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.22-sammanfattning-natt-varmlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.24-sammanfattning-natt-vasternorrlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-01.27-vapenlagen-norberg/",
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.23-sammanfattning-natt-vasterbottens-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.22-sammanfattning-natt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-02.10-narkotikabrott-vasteras/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-02.58-rattfylleri-stockholm/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-00.44-stoldinbrott-lomma/",
@@ -1004,14 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-15.16-misshandel-haninge/",
   "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-16.37-trafikolycka-orebro/",
   "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-17.03-trafikolycka-orebro/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-14.48-larm-inbrott-jarfalla/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-14.17-arbetsplatsolycka-solna/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-16.09-trafikolycka-tranas/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-15.22-trafikbrott-lulea/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-14.47-trafikolycka-hagfors/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-13.55-brand-tanum/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-14.16-brand-stenungsund/",
-  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-11.45-misshandel-ornskoldsvik/"
+  "https://polisen.se/aktuellt/handelser/2026/november/24/24-november-14.48-larm-inbrott-jarfalla/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796278478.7664912,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796278494.3811533,
-  "https://www.bt.se/rss": 1796278827.8400385,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796278828.5756683,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796278830.8069131,
-  "https://vallentunanya.se/": 1796278831.5905867,
-  "https://elfsborg.se/feed/": 1796278832.2483852,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796278833.2376184,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796278833.3473208,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796278833.6747923,
-  "https://www.dexerto.com/pokemon/feed/": 1796278833.9094489
+  "https://www.bt.se/rss": 1796279138.9563549,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796279139.7943811,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796279153.3960245,
+  "https://vallentunanya.se/": 1796279154.2813454,
+  "https://elfsborg.se/feed/": 1796279154.9204676,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796279155.9128456,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796279156.0105665,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796279156.3824747,
+  "https://www.dexerto.com/pokemon/feed/": 1796279156.707798
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "bb603373-9902-5ede-959f-821fa09991b2",
