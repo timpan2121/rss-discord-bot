@@ -10,6 +10,8 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "3cc1ae60-c72d-471a-af4e-cb046ee02ead",
+  "a4157657-026f-4edf-94d4-859ceea269b7",
   "7d7da208-1567-4265-a160-d02679fefda3",
   "b2d237d5-820c-4a21-8cdc-f5e03c3f2b86",
   "9a1d7eba-9ae4-4144-b910-ae87c4937f46",
@@ -507,9 +509,7 @@
   "709c453c-7eba-4ab9-ad5d-ec44e6a90625",
   "1623a9df-e11f-43cb-9256-315d647e1ba0",
   "be9c7d39-cf8f-43af-ac6c-21797158c259",
-  "06214033-720b-44fe-a73a-86edad8c97bf",
-  "3bacc7e0-a11b-4678-8f8a-5d1dce0123b1",
-  "61f59ceb-d0c9-43f4-af03-e7db09ed04af"
+  "06214033-720b-44fe-a73a-86edad8c97bf"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.31-trafikolycka-falun/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796282283.6770105,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796282297.5010881,
-  "https://www.bt.se/rss": 1796283545.4744692,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796283546.178678,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796283546.8509521,
-  "https://vallentunanya.se/": 1796283547.6195269,
-  "https://elfsborg.se/feed/": 1796283552.7621996,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796283553.591432,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796283553.7369864,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796283554.1137326,
-  "https://www.dexerto.com/pokemon/feed/": 1796283554.3363001
+  "https://www.bt.se/rss": 1796283858.1198678,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796283862.0556738,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796283862.8200648,
+  "https://vallentunanya.se/": 1796283863.5689216,
+  "https://elfsborg.se/feed/": 1796283865.5702748,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796283866.5251007,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796283866.6073668,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796283866.910822,
+  "https://www.dexerto.com/pokemon/feed/": 1796283867.1417658
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "bb603373-9902-5ede-959f-821fa09991b2",
@@ -1071,6 +1071,7 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/bengt-har-faangat-vallentunas-forvandling/5245",
   "https://vallentunanya.se/nyheter/vma-testas-i-telefonen-paa-maandag/5247",
   "https://vallentunanya.se/nyheter/nya-parkeringsregler-vid-karlslundsskolan/5246",
   "https://vallentunanya.se/sport/veteranerna-visade-vagen/5243",
