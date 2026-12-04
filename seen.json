@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "5a579e74-ee00-42f9-abb6-64c75c0025d5",
   "024e2c13-6762-40e4-867d-ffd704234bab",
   "652b720c-defa-4244-ba25-eee08f93a4eb",
   "540b1ba6-c0f7-4ca9-8eba-c3a0a61cbc6b",
@@ -508,8 +509,7 @@
   "ad1f8fd2-02d0-4588-bd5b-e840cc26612a",
   "6b4022f8-036d-403b-88ce-c3a171408385",
   "b4436813-80e2-472a-b21c-6497d60f9d8b",
-  "708b434b-0a07-42fa-bc67-a476bbc31d3d",
-  "c98dd68f-cf6c-424e-a1d2-260a5f30c0f6"
+  "708b434b-0a07-42fa-bc67-a476bbc31d3d"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-13.28-trafikolycka-stockholm/",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796391229.19662,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796391239.182131,
-  "https://www.bt.se/rss": 1796391560.73047,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796391561.5234978,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796391562.2455049,
-  "https://vallentunanya.se/": 1796391563.073582,
-  "https://elfsborg.se/feed/": 1796391563.6853797,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796391564.6423936,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796391564.762625,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796391565.2004907,
-  "https://www.dexerto.com/pokemon/feed/": 1796391565.4173658
+  "https://www.bt.se/rss": 1796391870.8999074,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796391872.9114783,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796391875.7540574,
+  "https://vallentunanya.se/": 1796391876.471962,
+  "https://elfsborg.se/feed/": 1796391877.0244699,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796391878.0004778,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796391878.2052536,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796391878.559616,
+  "https://www.dexerto.com/pokemon/feed/": 1796391880.177502
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "99e00745-9c42-5468-a1b3-a510054bc311",
@@ -1248,6 +1248,7 @@
   "157112"
  ],
  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": [
+  "CBMibEFVX3lxTE5wdUszX2U3NW9YcUQyd1E1QVE5LUNHQTdGVDI1ZFFnckhPUXl6LVZ6RHVpajcwVDBac0ROc09FME1JVElreXBTSmxGRVlkR19qQ1NWTEFVVUZtM0txbXpzU251cnNFclV2Q0txcA",
   "CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE",
   "CBMiakFVX3lxTE9VZktwZ1NkdjR0ejVsYjA2N28ySm9ya1V6b2llalZRaFdjbTFRblhjMTRmdV9ETTVlaEU3MDRPQi1YclNWSDJWUkh5VTV5R092Q05zb3lTRVQ3ekRPckwzSmxFNGV1RkhEc1E",
   "CBMijwFBVV95cUxOV2JLQnNCUUNhR2Jxc2NuOFQwUnpVMm5MTkE5cy1OdHprallSU0ZPNG5tN1NWaFdwRnRoMnNSXzdWZlhfMXdqcnVuRTVVOWRYaVhBMEdtOW1GbkZoNjREMHlhcmwxUG5FNHlua1gxRkFfLVR4cjlvNThwNUtwaTdaclFjYno0Z0k0NmhZcG1pUQ",
