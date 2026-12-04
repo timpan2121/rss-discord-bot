@@ -512,6 +512,12 @@
   "ddafaf27-7cf9-4ddc-9fe8-268114b6aaf5"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-07.01-sammanfattning-natt-vasterbottens-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-07.00-sammanfattning-natt-hallands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-07.00-sammanfattning-natt-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-07.00-sammanfattning-natt-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-07.00-sammanfattning-natt-varmlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-07.00-sammanfattning-natt-vastra-gotalands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-06.05-trafikolycka-vilt-hultsfred/",
   "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-06.54-sammanfattning-natt-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/4/4-december-02.51-skadegorelse-lund/",
@@ -1005,13 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-22.02-olaga-intrang-hassleholm/",
   "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-21.21-trafikolycka-solna/",
   "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-21.24-trafikkontroll-skelleftea/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-18.40-vallande-till-kroppsskada-pajala/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-20.52-trafikolycka-vilt-norrbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-20.36-trafikolycka-vilt-jamtlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-17.18-trafikolycka-uppsala/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-15.54-trafikkontroll-sundsvall/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-18.22-trafikolycka-sundsvall/",
-  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-14.30-valdhot-mot-tjansteman-fagersta/"
+  "https://polisen.se/aktuellt/handelser/2026/november/25/25-november-18.40-vallande-till-kroppsskada-pajala/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796360999.7018788,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796361004.9506373,
-  "https://www.bt.se/rss": 1796363842.6204693,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796363843.604167,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796363848.3998187,
-  "https://vallentunanya.se/": 1796363849.208208,
-  "https://elfsborg.se/feed/": 1796363850.0505278,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796363851.268117,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796363851.3086967,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796363851.4262717,
-  "https://www.dexerto.com/pokemon/feed/": 1796363851.6581244
+  "https://www.bt.se/rss": 1796364157.5698183,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796364158.5157242,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796364169.9138083,
+  "https://vallentunanya.se/": 1796364170.7218382,
+  "https://elfsborg.se/feed/": 1796364171.469426,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796364172.69426,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796364172.7705595,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796364172.900122,
+  "https://www.dexerto.com/pokemon/feed/": 1796364173.1070154
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "99e00745-9c42-5468-a1b3-a510054bc311",
