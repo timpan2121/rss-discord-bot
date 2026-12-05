@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "8c31438a-55ca-4b8d-97dc-096dfb8c6c65",
   "19ad3b71-6740-41da-8b60-9e61d0708b58",
   "69e03242-302f-4db4-bf6d-1c756262adad",
   "1c5ca907-43aa-408c-93ab-2dc9941dccb7",
@@ -508,10 +509,12 @@
   "613fb0ab-9ea6-47f7-b4fd-8c7e58c4b092",
   "122a4624-0c8c-44f5-8c06-4abba4234e80",
   "83ab7aab-875b-42fb-94ad-dd49f093106d",
-  "080ada7c-3335-4eec-8f55-30a394d50d89",
-  "a2c7cb0f-a02c-4407-8ab3-f4ec5e035b53"
+  "080ada7c-3335-4eec-8f55-30a394d50d89"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/5/5-december-15.44-ran-haninge/",
+  "https://polisen.se/aktuellt/handelser/2026/december/5/5-december-15.38-sjukdomolycksfall-sundbyberg/",
+  "https://polisen.se/aktuellt/handelser/2026/december/5/5-december-14.07-misshandel-grov-stockholm/",
   "https://polisen.se/aktuellt/handelser/2026/december/5/5-december-15.22-brand-bollebygd/",
   "https://polisen.se/aktuellt/handelser/2026/december/5/5-december-11.18-forsvunnen-person-eskilstuna/",
   "https://polisen.se/aktuellt/handelser/2026/december/5/5-december-11.11-arbetsplatsolycka-karlstad/",
@@ -1008,10 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-07.48-forsvunnen-person-arjang/",
   "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-07.27-sammanfattning-natt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-01.13-skadegorelse-uppsala/",
-  "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-07.23-sammanfattning-natt-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-07.22-sammanfattning-natt-vasternorrlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-07.22-sammanfattning-natt-jamtlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-00.45-misshandel-grov-stockholm/"
+  "https://polisen.se/aktuellt/handelser/2026/november/27/27-november-07.23-sammanfattning-natt-vasterbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1029,15 +1029,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796485279.045427,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796485325.1774945,
-  "https://www.bt.se/rss": 1796487563.445623,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796487564.4757047,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796487567.2068863,
-  "https://vallentunanya.se/": 1796487568.0455139,
-  "https://elfsborg.se/feed/": 1796487568.6451025,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796487569.7691784,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796487570.0057893,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796487570.2363586,
-  "https://www.dexerto.com/pokemon/feed/": 1796487570.5063012
+  "https://www.bt.se/rss": 1796487875.778645,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796487877.8116796,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796487882.6101103,
+  "https://vallentunanya.se/": 1796487883.798147,
+  "https://elfsborg.se/feed/": 1796487884.438415,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796487885.5684936,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796487885.6441364,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796487886.0030785,
+  "https://www.dexerto.com/pokemon/feed/": 1796487886.2993424
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "99e00745-9c42-5468-a1b3-a510054bc311",
