@@ -10,6 +10,10 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "0f77eb22-d4de-4bfd-88ec-0c80557bf3a6",
+  "3e83365d-95f1-4d5b-be10-2806a710d2b5",
+  "32c1b8af-a736-4d7a-921b-00e4b2fbf242",
+  "f758cdfb-e729-43d7-8fe2-6eef2a4bbc5c",
   "e8492026-a5aa-4476-a031-2ee003ba0dc7",
   "a558d4e1-176c-4263-8877-4ce5f891928c",
   "f9e42db7-090a-4cf8-9fa8-c6d21e0c1fa4",
@@ -505,11 +509,7 @@
   "f42e547b-4474-43ce-a588-8e339f257976",
   "a929c79c-6b6b-4e5f-bb74-0b7bab0c974c",
   "6ed46bd4-2e02-4588-9c7e-6983706deb0f",
-  "c67f050a-a64c-4d8e-a67b-00f313b7a379",
-  "fd5ae245-be64-474e-81cc-66db24ae5edf",
-  "e97eec4c-7ecd-457a-b4ae-9697aaa13a63",
-  "a5f07eb5-d2fb-4c2d-bee4-d56e2a4d355a",
-  "c273554f-3d93-44d9-9031-666d6c6c9508"
+  "c67f050a-a64c-4d8e-a67b-00f313b7a379"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/6/6-december-01.39-farligt-foremal-misstankt-sigtuna/",
@@ -1027,17 +1027,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1796532621.5357924,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796532626.323176,
-  "https://www.bt.se/rss": 1796532941.8904738,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796532943.908349,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796532944.623535,
-  "https://vallentunanya.se/": 1796532945.450329,
-  "https://elfsborg.se/feed/": 1796532946.0989904,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796532947.2331557,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796532947.4021754,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796532947.709566,
-  "https://www.dexerto.com/pokemon/feed/": 1796532947.990429
+  "https://eurocop.nu/rss.xml": 1796533252.873234,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796533277.357027,
+  "https://www.bt.se/rss": 1796533297.2496963,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796533303.0056074,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796533304.29813,
+  "https://vallentunanya.se/": 1796533305.105053,
+  "https://elfsborg.se/feed/": 1796533305.6634414,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796533306.6656501,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796533306.90919,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796533307.2541473,
+  "https://www.dexerto.com/pokemon/feed/": 1796533312.931276
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "99e00745-9c42-5468-a1b3-a510054bc311",
