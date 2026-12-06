@@ -1014,6 +1014,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/28/28-november-00.05-rattfylleri-solvesborg/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
+  "http://www.eurocop.nu/medlem/?n=2259",
   "http://www.eurocop.nu/medlem/?n=2258",
   "http://www.eurocop.nu/medlem/?n=2257",
   "http://www.eurocop.nu/medlem/?s=0",
@@ -1027,17 +1028,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1796579360.092299,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796579360.5019836,
-  "https://www.bt.se/rss": 1796579671.8150706,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796579672.6014879,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796579673.1363742,
-  "https://vallentunanya.se/": 1796579673.7600694,
-  "https://elfsborg.se/feed/": 1796579674.1709912,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796579674.8581069,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796579674.8985596,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796579675.2107022,
-  "https://www.dexerto.com/pokemon/feed/": 1796579675.4759398
+  "https://eurocop.nu/rss.xml": 1796579980.1216252,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796579980.4205623,
+  "https://www.bt.se/rss": 1796579981.7264507,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796579982.3540316,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796579982.8882394,
+  "https://vallentunanya.se/": 1796579983.749304,
+  "https://elfsborg.se/feed/": 1796579984.1592813,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796579984.857134,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796579984.8958757,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796579985.313314,
+  "https://www.dexerto.com/pokemon/feed/": 1796580003.622455
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "99e00745-9c42-5468-a1b3-a510054bc311",
