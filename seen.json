@@ -10,6 +10,10 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "782e6507-67ef-42ee-abbe-0c207c331b0d",
+  "675852fd-08ff-4dc9-b655-d9386083ddb2",
+  "a85bbcc4-e8da-4be6-88a7-6a3e8750e21a",
+  "d342ccc1-c22b-4cf7-bead-260477cffe0c",
   "95ed2b3b-978a-438e-acc3-4fad8b6a8e7a",
   "fba683f0-972d-44b3-ab02-e84093560880",
   "4272876f-ed04-4648-870c-7854ab420a2a",
@@ -505,13 +509,11 @@
   "f82d396f-32d4-488a-aeb0-6ecf5f18e084",
   "f69f44a4-82af-47be-8b5e-4a420716d1c9",
   "a6545e48-1c28-4e92-bf3e-32263eac3139",
-  "6621c320-8be8-470a-8da4-808d005af306",
-  "131add16-09aa-4c00-a9eb-7cc7b71029e1",
-  "58823ad5-fe2f-4740-ba5f-b702e425aa7b",
-  "85060334-3dc5-48f8-b3c6-e2d8a2698dee",
-  "f54cbc12-f01c-434d-af3a-2d172db8230d"
+  "6621c320-8be8-470a-8da4-808d005af306"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/7/7-december-16.44-trafikolycka-skelleftea/",
+  "https://polisen.se/aktuellt/handelser/2026/december/7/7-december-16.19-arbetsplatsolycka-gallivare/",
   "https://polisen.se/aktuellt/handelser/2026/december/7/7-december-18.55-trafikolycka-vilt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/7/7-december-18.23-trafikkontroll-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/7/7-december-18.16-trafikkontroll-vasterbottens-lan/",
@@ -1009,9 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-12.09-skadegorelse-oskarshamn/",
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-11.06-rattfylleri-berg/",
   "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-12.40-trafikkontroll-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-12.30-trafikbrott-asele/",
-  "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-11.24-trafikolycka-singel-hagfors/",
-  "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-04.44-morddrap-stockholm/"
+  "https://polisen.se/aktuellt/handelser/2026/november/29/29-november-12.30-trafikbrott-asele/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2259",
@@ -1030,15 +1030,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796665682.9485157,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796665713.0188,
-  "https://www.bt.se/rss": 1796666354.3494232,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796666356.7138638,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796666359.0654726,
-  "https://vallentunanya.se/": 1796666359.851558,
-  "https://elfsborg.se/feed/": 1796666360.4399538,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796666361.5264423,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796666361.6512282,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796666361.9859753,
-  "https://www.dexerto.com/pokemon/feed/": 1796666362.2145944
+  "https://www.bt.se/rss": 1796666667.7400513,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796666673.3875883,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796666676.8592422,
+  "https://vallentunanya.se/": 1796666677.6458566,
+  "https://elfsborg.se/feed/": 1796666678.2444584,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796666679.2901332,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796666679.5109448,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796666679.870399,
+  "https://www.dexerto.com/pokemon/feed/": 1796666680.1070397
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "b7b32447-7dfd-4dce-b5ab-6dc09cb29b0b",
