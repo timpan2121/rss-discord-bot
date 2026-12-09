@@ -10,6 +10,9 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "ad03cdba-7e6f-49d5-b1f6-fc408a3765ae",
+  "84c15001-8844-45ab-a889-793b863abdc4",
+  "4bff7449-415a-4933-81ef-2d4a9f51f4c1",
   "bae2166e-eaff-4457-bc7e-446634afb947",
   "3b0a7449-8e5b-4532-bbea-983776d9d55c",
   "d24265d4-eaed-4f24-86bf-ed4411c9a12a",
@@ -506,10 +509,7 @@
   "b53bc56e-d5b7-4755-a040-8771b7ac557a",
   "cca024d3-c122-4269-9b54-401352581bc1",
   "0e1b739f-7722-4bff-a1f2-86a4cdade538",
-  "f00b5842-68e1-42ce-8415-d273bcf1fa7a",
-  "412f855e-6d57-4ca2-88bc-e4d5882a782b",
-  "d7947a46-b22b-4260-916f-3ba464bc0122",
-  "2974b59f-4feb-4098-ba9f-57b0d85f87ba"
+  "f00b5842-68e1-42ce-8415-d273bcf1fa7a"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-04.13-brand-ljungby/",
@@ -1030,15 +1030,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796793698.3878398,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796793703.9030983,
-  "https://www.bt.se/rss": 1796794653.38528,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796794655.2986968,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796794656.0830848,
-  "https://vallentunanya.se/": 1796794656.8322873,
-  "https://elfsborg.se/feed/": 1796794657.4179046,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796794658.3539634,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796794658.535552,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796794658.8207004,
-  "https://www.dexerto.com/pokemon/feed/": 1796794659.0794206
+  "https://www.bt.se/rss": 1796794963.2900748,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796794967.601777,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796794968.4541512,
+  "https://vallentunanya.se/": 1796794969.1842117,
+  "https://elfsborg.se/feed/": 1796794969.6876838,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796794970.588904,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796794970.7579195,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796794971.0525641,
+  "https://www.dexerto.com/pokemon/feed/": 1796794971.3052518
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "26dfa1a2-7b8e-4abc-b004-58b439f97919",
