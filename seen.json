@@ -1028,17 +1028,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1796823792.7186375,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796823817.7556236,
-  "https://www.bt.se/rss": 1796827273.64687,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796827274.570019,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796827275.5060797,
-  "https://vallentunanya.se/": 1796827276.466056,
-  "https://elfsborg.se/feed/": 1796827277.1357636,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796827278.2525709,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796827278.337158,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796827278.4732819,
-  "https://www.dexerto.com/pokemon/feed/": 1796827278.770182
+  "https://eurocop.nu/rss.xml": 1796827584.0665689,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796827609.100093,
+  "https://www.bt.se/rss": 1796827629.5519786,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796827630.5378032,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796827631.4408722,
+  "https://vallentunanya.se/": 1796827632.4757273,
+  "https://elfsborg.se/feed/": 1796827635.101261,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796827636.2087955,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796827636.2799568,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796827636.426663,
+  "https://www.dexerto.com/pokemon/feed/": 1796827642.067492
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "26dfa1a2-7b8e-4abc-b004-58b439f97919",
@@ -1078,6 +1078,7 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/slog-dottern-efter-kritik-om-rokning/5268",
   "https://vallentunanya.se/nyheter/morbyvagen-faar-begransad-framkomlighet/5267",
   "https://vallentunanya.se/nyheter/vallentunabostader-del-av-miljardaffar/5266",
   "https://vallentunanya.se/nyheter/snovader-paa-gaang-och-goda-chanser-till-en-vit-jul/5265",
