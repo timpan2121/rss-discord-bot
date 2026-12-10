@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "f70e7890-424e-493c-a1d8-e37fcedc4bba",
   "b99e2d91-f505-4f67-885f-00f71e154921",
   "6f320332-e1b7-4d89-a366-e69e54e62557",
   "5ec6aef9-cde6-41df-9b5e-dc8318888c05",
@@ -508,10 +509,11 @@
   "1571e992-15c2-4e9b-b7c7-e21834f6aeaa",
   "06c0deaa-ef6c-4f95-a415-8dd26d8dce8c",
   "cedefd2a-9bce-4f21-9f68-89d87e686ab3",
-  "1d4a85f0-28d4-49a0-a5e2-85a95d05a4ee",
-  "05afc8e1-d904-437f-a71e-36b9f07a2145"
+  "1d4a85f0-28d4-49a0-a5e2-85a95d05a4ee"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-07.45-sammanfattning-natt-sodermanlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-07.44-sammanfattning-natt-ostergotlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-07.43-sammanfattning-natt-jonkopings-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-00.25-skadegorelse-botkyrka/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-22.46-valdhot-mot-tjansteman-stockholm/",
@@ -1009,9 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-10.09-trafikolycka-vasteras/",
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-09.41-skadegorelse-hudiksvall/",
   "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-11.41-trafikkontroll-vasternorrlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-11.36-trafikkontroll-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-11.29-trafikkontroll-norrbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/1/1-december-21.25-ran-boras/"
+  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-11.36-trafikkontroll-vasterbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2259",
@@ -1030,15 +1030,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796884142.770886,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796884167.809243,
-  "https://www.bt.se/rss": 1796885131.9305086,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796885133.961525,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796885136.0894732,
-  "https://vallentunanya.se/": 1796885137.059697,
-  "https://elfsborg.se/feed/": 1796885141.455294,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796885142.5646825,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796885142.631947,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796885142.836496,
-  "https://www.dexerto.com/pokemon/feed/": 1796885143.3515923
+  "https://www.bt.se/rss": 1796885448.1368911,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796885450.0923584,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796885453.540205,
+  "https://vallentunanya.se/": 1796885454.519838,
+  "https://elfsborg.se/feed/": 1796885466.817881,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796885467.9751182,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796885468.0849285,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796885468.3190155,
+  "https://www.dexerto.com/pokemon/feed/": 1796885468.6739357
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "bda6a21f-56c7-45e3-b352-5902d11cf980",
@@ -1079,6 +1079,12 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/saa-forandras-busstrafiken-2027/5278",
+  "https://vallentunanya.se/nyheter/saa-maanga-rovdjur-har-rapporterats-i-vallentuna/5276",
+  "https://vallentunanya.se/sport/tvaa-maal-av-lund-nar-vibk-vande/5275",
+  "https://vallentunanya.se/sport/tung-start-for-vallentunas-juniorer/5273",
+  "https://vallentunanya.se/sport/soderstrom-tog-vm-silver-och-guilotte-hemma-i-vallentuna-ibk/5272",
+  "https://vallentunanya.se/nyheter/skyltar-ska-stoppa-obehoriga/5271",
   "https://vallentunanya.se/kronika/aaret-daa-inget-eller-allt-hande/5270",
   "https://vallentunanya.se/ledera/den-lilla-handlingen-som-satter-naagot-i-rorelse/5269",
   "https://vallentunanya.se/nyheter/slog-dottern-efter-kritik-om-rokning/5268",
