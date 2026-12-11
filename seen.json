@@ -512,6 +512,9 @@
   "1b563b54-3ded-4642-a87d-1c4055cf65e7"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.07-sammanfattning-natt-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.08-sammanfattning-natt-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.09-sammanfattning-natt-varmlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-06.52-sammanfattning-kvall-och-natt-hallands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-06.51-sammanfattning-kvall-och-natt-vastra-gotalands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-06.35-misshandel-kristianstad/",
@@ -1008,10 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.24-sammanfattning-natt-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-01.27-vapenlagen-norberg/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.23-sammanfattning-natt-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.22-sammanfattning-natt-norrbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-02.10-narkotikabrott-vasteras/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-02.58-rattfylleri-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-00.44-stoldinbrott-lomma/"
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.22-sammanfattning-natt-norrbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2259",
@@ -1030,15 +1030,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796966668.3773308,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796966673.548689,
-  "https://www.bt.se/rss": 1796969189.6231775,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796969190.3205295,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796969190.9206817,
-  "https://vallentunanya.se/": 1796969191.606021,
-  "https://elfsborg.se/feed/": 1796969192.0036836,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796969192.8075855,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796969192.9776337,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796969193.3675604,
-  "https://www.dexerto.com/pokemon/feed/": 1796969193.631767
+  "https://www.bt.se/rss": 1796969498.2560725,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796969499.0437198,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796969503.4739318,
+  "https://vallentunanya.se/": 1796969504.178483,
+  "https://elfsborg.se/feed/": 1796969504.5723639,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796969505.4033105,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796969505.4801135,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796969505.9201024,
+  "https://www.dexerto.com/pokemon/feed/": 1796969506.2248287
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "22efe558-125a-4e25-84ac-7ff46705cc25",
