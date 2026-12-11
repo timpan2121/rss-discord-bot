@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "09c256a1-89e7-45a8-a602-131ac122b7f6",
   "d65c85b5-03ec-4ecc-a5af-c8e95c9715a3",
   "c0520022-cd6c-4ca0-b9dc-bd0ebb41a900",
   "556bd02c-7c3c-4ca6-8762-915739738aae",
@@ -508,10 +509,14 @@
   "3319c3d5-1cb9-48d2-819f-ab972ec1a0ef",
   "85a05f53-f7d4-48e4-ba12-1cc3ee425fc5",
   "e23a25d3-06e9-460a-ab7a-bf33a3c0278d",
-  "d05102c5-96be-4058-87ec-8e2bbd6d1bad",
-  "818d31df-1855-42d1-8ff9-e834e2504500"
+  "d05102c5-96be-4058-87ec-8e2bbd6d1bad"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.17-trafikbrott-osteraker/",
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-01.00-stold-stockholm/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-22.46-misshandel-sollentuna/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-21.04-ofredandeforargelse-stockholm/",
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.42-trafikolycka-malmo/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.22-trafikolycka-jonkoping/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.46-sammanfattning-natt-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-07.37-trafikolycka-askersund/",
@@ -1006,12 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.45-arbetsplatsolycka-vaxjo/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-08.02-trafikolycka-linkoping/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-08.53-trafikolycka-landskrona/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.41-stold-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-08.04-brand-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-08.02-trafikolycka-skovde/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-08.10-trafikolycka-mariestad/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.31-trafikolycka-falun/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-08.06-trafikolycka-hassleholm/"
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.41-stold-stockholm/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2259",
@@ -1030,15 +1030,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1796970436.3467243,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1796970446.4890487,
-  "https://www.bt.se/rss": 1796972313.7657464,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796972315.6473806,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796972317.6647172,
-  "https://vallentunanya.se/": 1796972318.3621001,
-  "https://elfsborg.se/feed/": 1796972318.8367434,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796972319.6516354,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796972319.7358432,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796972320.0810766,
-  "https://www.dexerto.com/pokemon/feed/": 1796972320.3342602
+  "https://www.bt.se/rss": 1796972624.4539187,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796972626.6364672,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796972635.123834,
+  "https://vallentunanya.se/": 1796972635.6887438,
+  "https://elfsborg.se/feed/": 1796972636.0896947,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796972637.0087585,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796972637.0728045,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796972637.4143002,
+  "https://www.dexerto.com/pokemon/feed/": 1796972637.7152972
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "22efe558-125a-4e25-84ac-7ff46705cc25",
