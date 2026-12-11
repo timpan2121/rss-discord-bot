@@ -10,6 +10,16 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "4b5b8b7c-5d9d-4efc-83b0-59dfd253f6d8",
+  "542ef895-25c9-4eaf-aa76-8e17db2156dc",
+  "0195a70e-5c29-4b22-8c3d-c1806d5e282d",
+  "90136230-56f4-4aa9-a769-2bfee671ca00",
+  "05316bf1-f2fa-4f52-9442-61e73e203933",
+  "2a74df06-0663-4455-9593-8894ecbba74f",
+  "864fe699-862d-487e-b2d3-83d09033a773",
+  "4966e71e-412d-4e79-bd8d-648a40660374",
+  "1c53da39-0e46-41f9-8bcf-b6701b0737a5",
+  "013b815b-879c-426b-8571-4f3924746fd4",
   "8396453b-7efe-44e7-a31f-e7bde3d418a2",
   "29f583f6-19b8-4c64-9fde-d3cf9fc70f36",
   "bcdb374f-6775-42f0-bf86-0b575b90827d",
@@ -499,19 +509,18 @@
   "e72a658f-2476-4660-b5e7-0119114eba3c",
   "08f552b8-0b0f-48c4-b8bb-6179ec25888b",
   "1d2a1e27-2eab-4905-9e3a-40ecee10c62c",
-  "9b478545-7e55-403c-bb1d-4328bf046be0",
-  "eb2b6d08-8f99-4041-983c-d3f017fa2bb1",
-  "60dc0c08-cbeb-4233-83f6-df691adf3981",
-  "6be24e6d-5f59-46b3-a3b3-a3b54dfd056e",
-  "0fa4f834-bf0d-4af3-bf93-64c0ef6c32cf",
-  "578816f7-b5f7-4260-a4e1-9fb2dc262dec",
-  "3614e691-3189-4e6d-9c2f-d8da542905b4",
-  "668201a1-7ced-49b1-8cce-b51009d6d18d",
-  "fb101e35-9777-4134-87f5-e8c082abbe8a",
-  "fe6fc6d4-b00e-4576-91d1-c1286653715c",
-  "331b9723-181f-4011-965c-7c50b297ba93"
+  "9b478545-7e55-403c-bb1d-4328bf046be0"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-21.19-trafikolycka-hammaro/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-20.42-trafikolycka-pitea/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-17.23-ovrigt-harnosand/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-19.11-trafikolycka-personskada-uppsala/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-18.49-trafikolycka-norrtalje/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-19.02-brand-lilla-edet/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-16.43-trafikolycka-umea/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-15.25-stold-umea/",
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-10.31-valdhot-mot-tjansteman-ornskoldsvik/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-13.17-trafikolycka-singel-timra/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-15.53-trafikolycka-karlskoga/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-15.21-stold-robertsfors/",
@@ -1002,16 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.04-sammanfattning-natt-ostergotlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.00-sammanfattning-natt-vastra-gotalands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-07.00-sammanfattning-natt-hallands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-06.17-trafikolycka-lund/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-04.06-olaga-hot-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/december/3/2-december-22.34-brand-kristianstad/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-21.33-trafikolycka-sjobo/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-20.01-narkotikabrott-stromsund/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-16.41-misshandel-skelleftea/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-20.03-fylleri-sundsvall/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-16.43-sexualbrott-enkoping/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-18.50-trafikolycka-personskada-hudiksvall/",
-  "https://polisen.se/aktuellt/handelser/2026/december/2/2-december-20.14-trafikolycka-karlskoga/"
+  "https://polisen.se/aktuellt/handelser/2026/december/3/3-december-06.17-trafikolycka-lund/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2259",
@@ -1028,19 +1028,20 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1796914247.1050014,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796914257.3565714,
-  "https://www.bt.se/rss": 1796917671.813729,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796917672.6850479,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796917673.4931273,
-  "https://vallentunanya.se/": 1796917674.2450466,
-  "https://elfsborg.se/feed/": 1796917674.690217,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1796917675.6742425,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796917675.8400028,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796917676.2451837,
-  "https://www.dexerto.com/pokemon/feed/": 1796917676.536007
+  "https://eurocop.nu/rss.xml": 1796947845.7895496,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1796947870.8189757,
+  "https://www.bt.se/rss": 1796947884.831,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1796947899.1857798,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1796947911.589451,
+  "https://vallentunanya.se/": 1796947913.5189085,
+  "https://elfsborg.se/feed/": 1796947914.0640094,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1796947915.1015193,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1796947915.3575168,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1796947916.869243,
+  "https://www.dexerto.com/pokemon/feed/": 1796947919.279913
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
+  "22efe558-125a-4e25-84ac-7ff46705cc25",
   "bda6a21f-56c7-45e3-b352-5902d11cf980",
   "26dfa1a2-7b8e-4abc-b004-58b439f97919",
   "4ab7f012-bc4d-44b7-82ff-572d74582fe7",
@@ -1254,6 +1255,7 @@
   "https://bollsvenskan.se/nyhetsflode/?post_id=b580a554-ecea-bb53-751e-a3e91f439b0b"
  ],
  "https://www.pokebeach.com/forums/forums/-/index.rss": [
+  "157127",
   "157176",
   "157175",
   "157169",
@@ -1288,6 +1290,7 @@
   "157112"
  ],
  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": [
+  "CBMikgFBVV95cUxOV2NGMUxsQm1mNVgxWnJMb0lMSi1Sek5GRWVFVUx6MnV5b0tLb0xZT2FMaXM0UXNIRFh2aWpNWkRpWlpUNE5FeTBEN3hKQUhzOFNXV0R1cXlNb2lPNXBnbWxSR1M2WTJRbEVDT2gzakVEMmVlWlpwLW5XaVk1TU9LLUJzUl9FLTBKcndQaTBRUDF1UQ",
   "CBMibkFVX3lxTE1JS1cycTJXOXVidW5jRXlRZmRHWFhOLUVKenpRMHJZajc4N3JEc1ZhVzNCV2F4anJvRlQ3bGR0bW9qeWpGcEFYTzBrSHJVUHR0M3VDbXZ4QTc5UDh3YkYzTjlQMUNDcWFWalh5Y3dR",
   "CBMimAFBVV95cUxQZ0pYY2phVTVGSy1DOExzZVVlc1BtU0Y0Y2MweTJtaEtBamNBV09QQ3c0Z1ZSSXpkaDVrMGxoNkZROXpVUFhBdkVwQzZQQ3BlRlBLdTgwNDJVZTYwaEUwaktWMWdyUFhEUXZQSlZtZENkcVE3d2tuRnhOUGZiN3JxS1NpWmQ2OUtIUUZEdzZkTllYbHhVbmhlUQ",
   "CBMingFBVV95cUxPQVQ1bTk0Y0U3R3FwQ3puaWljdHZQel8xbHNfX1NfUFM1WkVBdjh2QVNXc3R2d2g4RGZiU3FVVFp4RTVTYmtYdkZtNUNpODlHTEFBcUtpclk0ck9ub3RpVU5UMEJLSXVMQV8yd1NJajJzVXhzVV9KNHhMb3Fic0J3cFo2ZjNWSGlzNkw5V2hld0NsTjBqSW5mX2dWMTJ2dw",
