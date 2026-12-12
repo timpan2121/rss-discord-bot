@@ -1030,15 +1030,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797112988.1336,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797113003.534468,
-  "https://www.bt.se/rss": 1797115480.2756572,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797115480.8996494,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797115481.8247778,
-  "https://vallentunanya.se/": 1797115482.736632,
-  "https://elfsborg.se/feed/": 1797115483.305522,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797115484.1339061,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797115484.2273276,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797115484.5076952,
-  "https://www.dexerto.com/pokemon/feed/": 1797115486.1619542
+  "https://www.bt.se/rss": 1797115792.6691456,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797115793.316556,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797115794.029039,
+  "https://vallentunanya.se/": 1797115795.2890775,
+  "https://elfsborg.se/feed/": 1797115796.0682938,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797115796.924459,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797115798.7148337,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797115798.978394,
+  "https://www.dexerto.com/pokemon/feed/": 1797115799.341763
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "22efe558-125a-4e25-84ac-7ff46705cc25",
@@ -1213,6 +1213,7 @@
   "https://elfsborg.se/?p=71160"
  ],
  "https://bollsvenskan.se/feed/if-elfsborg": [
+  "https://bollsvenskan.se/nyhetsflode/?post_id=1fdd476d-954f-56e3-a71b-3cf8c0bd116b",
   "https://bollsvenskan.se/nyhetsflode/?post_id=51387562-5536-b8a6-43a8-a2d70ed15dc7",
   "https://bollsvenskan.se/nyhetsflode/?post_id=9eac5c75-9132-0947-ddd5-36ec64cc160f",
   "https://bollsvenskan.se/nyhetsflode/?post_id=532954fa-0a69-62d7-9027-cb085bf247c2",
