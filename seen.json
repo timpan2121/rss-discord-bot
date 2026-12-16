@@ -512,6 +512,7 @@
   "4291c356-07db-4a4e-9927-15d4c1d9f27b"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/16/16-december-12.40-rattfylleri-munkfors/",
   "https://polisen.se/aktuellt/handelser/2026/december/16/16-december-11.20-misshandel-degerfors/",
   "https://polisen.se/aktuellt/handelser/2026/december/16/16-december-12.17-trafikkontroll-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/16/16-december-11.31-trafikolycka-pitea/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/8/8-december-13.23-motorfordon-stold-are/",
   "https://polisen.se/aktuellt/handelser/2026/december/8/8-december-18.27-trafikkontroll-jamtlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/8/8-december-18.40-rattfylleri-grums/",
-  "https://polisen.se/aktuellt/handelser/2026/december/8/8-december-18.27-trafikolycka-vilt-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/8/8-december-18.04-trafikkontroll-norrbottens-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/december/8/8-december-18.27-trafikolycka-vilt-vasterbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2260",
@@ -1031,15 +1031,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797424458.410557,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797424483.4441502,
-  "https://www.bt.se/rss": 1797426077.189305,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797426077.961567,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797426078.8534052,
-  "https://vallentunanya.se/": 1797426079.7383447,
-  "https://elfsborg.se/feed/": 1797426080.530179,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797426081.6975136,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797426081.894031,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797426082.1264744,
-  "https://www.dexerto.com/pokemon/feed/": 1797426082.5121555
+  "https://www.bt.se/rss": 1797426387.9307115,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797426388.7412465,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797426391.0776083,
+  "https://vallentunanya.se/": 1797426392.128484,
+  "https://elfsborg.se/feed/": 1797426395.2014427,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797426396.6340525,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797426396.8368392,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797426397.0076928,
+  "https://www.dexerto.com/pokemon/feed/": 1797426397.2526195
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "1ee59dc6-4939-451f-ad4d-9ccabc347c10",
@@ -1086,6 +1086,7 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/utegymmet-vid-gamla-ormstaskolan-gor-comeback/5284",
   "https://vallentunanya.se/nyheter/udda-och-jamna-sophamtningsveckor-byter-plats/5283",
   "https://vallentunanya.se/nyheter/vinterkraksjukan-sprids-igen-fler-fall-vantas/5282",
   "https://vallentunanya.se/nyheter/smet-efter-krock-med-a-traktor-misstanks-for-drograttfylla/5281",
