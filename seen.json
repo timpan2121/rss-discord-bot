@@ -10,6 +10,8 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "ad8a7070-0d56-43f6-a545-f8a5f5c35c65",
+  "eb6d60b7-3419-49f7-8994-b4e26867f249",
   "baa586ad-a8b6-4ce4-9ea9-91e96d851db1",
   "246e3a36-7f79-4d7f-8a3f-233eb798f34e",
   "2e5f4941-5417-42be-91ab-769dba410f73",
@@ -507,11 +509,14 @@
   "ad9fb871-8f76-48a0-8974-123a73684607",
   "9affbc2f-8709-4df7-999d-7b6794bfbd35",
   "2a856e8c-d12b-4b6f-a554-c423b8e8b544",
-  "db248bc2-6a34-4b85-9f8f-806788d226e9",
-  "78657e68-5f07-4855-8750-b591d511818b",
-  "3f6755b0-a0fd-4469-81b5-2b1a86fe709c"
+  "db248bc2-6a34-4b85-9f8f-806788d226e9"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/16/16-december-05.06-stoldinbrott-ljusdal/",
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.00-sammanfattning-natt-hallands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.00-sammanfattning-natt-vastra-gotalands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-05.20-ran-vapnat-tyreso/",
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.00-sammanfattning-natt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-06.31-trafikolycka-malmo/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-06.29-trafikolycka-kristianstad/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-02.29-valdhot-mot-tjansteman-helsingborg/",
@@ -1006,12 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.29-sammanfattning-natt-ostergotlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.27-sammanfattning-natt-jonkopings-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-06.22-skadegorelse-huddinge/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-02.11-stold-stockholm/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.17-ovrigt-kronobergs-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.17-sammanfattning-natt-norrbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.17-ovrigt-kalmar-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.16-ovrigt-blekinge-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.12-ovrigt-skane-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-02.11-stold-stockholm/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2260",
@@ -1031,15 +1031,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797484856.660932,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797484857.5189745,
-  "https://www.bt.se/rss": 1797487152.4521682,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797487153.4796302,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797487154.3997378,
-  "https://vallentunanya.se/": 1797487155.286114,
-  "https://elfsborg.se/feed/": 1797487155.9546528,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797487157.0399373,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797487157.0932882,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797487157.2352061,
-  "https://www.dexerto.com/pokemon/feed/": 1797487176.6611338
+  "https://www.bt.se/rss": 1797487482.1128645,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797487485.8592737,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797487493.1314726,
+  "https://vallentunanya.se/": 1797487494.0334349,
+  "https://elfsborg.se/feed/": 1797487494.7185676,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797487495.8235977,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797487495.877129,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797487496.009478,
+  "https://www.dexerto.com/pokemon/feed/": 1797487514.6964455
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "639b652c-f51c-4bf1-ba25-ddce1a8abff2",
