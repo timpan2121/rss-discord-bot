@@ -512,6 +512,9 @@
   "acd14fe9-a9eb-4836-adea-5dd27dd7a1d2"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-08.27-information-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-08.27-information-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-08.27-information-varmlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-08.21-trafikolycka-ornskoldsvik/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-06.40-trafikolycka-personskada-vallentuna/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.42-sammanfattning-natt-jamtlands-lan/",
@@ -1008,10 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-12.21-trafikolycka-singel-nykoping/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-12.02-trafikolycka-ornskoldsvik/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-09.24-kontroll-angelholm/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-08.19-trafikolycka-harjedalen/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.47-inbrott-ostersund/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-09.21-stold-sundsvall/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-10.13-trafikolycka-personskada-enkoping/"
+  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-08.19-trafikolycka-harjedalen/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2260",
@@ -1031,15 +1031,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797492144.302423,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797492145.0690835,
-  "https://www.bt.se/rss": 1797492145.4811597,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797492147.5144951,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797492149.6765425,
-  "https://vallentunanya.se/": 1797492150.4885898,
-  "https://elfsborg.se/feed/": 1797492158.6038084,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797492159.6699445,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797492159.7219353,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797492159.8559,
-  "https://www.dexerto.com/pokemon/feed/": 1797492179.61526
+  "https://www.bt.se/rss": 1797492485.0153973,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797492486.2540717,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797492492.0915973,
+  "https://vallentunanya.se/": 1797492493.0691688,
+  "https://elfsborg.se/feed/": 1797492505.3283236,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797492506.5969026,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797492506.6533551,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797492506.762488,
+  "https://www.dexerto.com/pokemon/feed/": 1797492507.0328856
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "ff4f0c0e-58ee-496a-8b78-29cd758e5ffc",
@@ -1089,6 +1089,12 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/reportage/en-blomstrande-jul/5299",
+  "https://vallentunanya.se/nyheter/rekordmaanga-affarsideer-bland-unga-foretagare/5295",
+  "https://vallentunanya.se/sport/fraan-vallentunasjons-vak-till-antarktis/5293",
+  "https://vallentunanya.se/sport/frida-aatta-paa-junior-sm/5291",
+  "https://vallentunanya.se/nyheter/engholm-har-hittat-sitt-lage/5290",
+  "https://vallentunanya.se/nyheter/saa-rustar-vallentuna-infor-den-nya-beredskapslagen/5289",
   "https://vallentunanya.se/sport/william-avgjorde-i-sudden-och-tung-start-for-goif-kaare/5294",
   "https://vallentunanya.se/nyheter/gustav-hammarsten-ringer-in-2027-paa-skansen/5288",
   "https://vallentunanya.se/nyheter/sandra-rudeberg-byter-fraan-sossarna-till-miljopartiet/5287",
