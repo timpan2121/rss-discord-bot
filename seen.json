@@ -1029,17 +1029,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1797503450.1735454,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797503460.9231079,
-  "https://www.bt.se/rss": 1797506882.1287065,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797506882.7736764,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797506883.7425623,
-  "https://vallentunanya.se/": 1797506884.3778017,
-  "https://elfsborg.se/feed/": 1797506884.793037,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797506885.568087,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797506885.714566,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797506886.1240776,
-  "https://www.dexerto.com/pokemon/feed/": 1797506886.366039
+  "https://eurocop.nu/rss.xml": 1797507190.935855,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797507196.038846,
+  "https://www.bt.se/rss": 1797507196.4861565,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797507197.143223,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797507197.9335296,
+  "https://vallentunanya.se/": 1797507198.8770332,
+  "https://elfsborg.se/feed/": 1797507199.3548677,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797507200.205532,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797507202.067862,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797507202.4123085,
+  "https://www.dexerto.com/pokemon/feed/": 1797507202.6408741
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "ff4f0c0e-58ee-496a-8b78-29cd758e5ffc",
@@ -1242,6 +1242,7 @@
   "https://elfsborg.se/?p=71160"
  ],
  "https://bollsvenskan.se/feed/if-elfsborg": [
+  "https://bollsvenskan.se/nyhetsflode/?post_id=a14b1277-8c55-1f93-d9c7-a27b6e8b3186",
   "https://bollsvenskan.se/nyhetsflode/?post_id=475c7ef8-c419-c617-33ec-ee1cbd32dc61",
   "https://bollsvenskan.se/nyhetsflode/?post_id=230600da-d0b7-54a5-24e5-82b9c85e29c2",
   "https://bollsvenskan.se/nyhetsflode/?post_id=8cbb9ff7-b3b8-3365-3041-5afeda8547a6",
