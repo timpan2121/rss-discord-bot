@@ -10,6 +10,12 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "e15ec7d2-662c-4bf6-bfbd-0418ad42ff65",
+  "ca5a0e02-681f-4e9a-a276-d3a85237f97a",
+  "3c6af7ef-064d-4cdc-92d5-fb9389e2fe6b",
+  "21941e32-42ca-48ed-963e-31052ba1662f",
+  "ce9415f8-1853-41a6-85d4-59ded794ded8",
+  "ce23a437-98a4-4b87-a422-1b9985a6e9d5",
   "92f1ef4d-d9b9-4835-b548-d1bb12062831",
   "ad8a7070-0d56-43f6-a545-f8a5f5c35c65",
   "eb6d60b7-3419-49f7-8994-b4e26867f249",
@@ -503,15 +509,10 @@
   "16934342-c0a2-4e10-8cb4-a00c1be076fb",
   "6b0782e3-b960-44bc-9640-cd48cb63830c",
   "acd14fe9-a9eb-4836-adea-5dd27dd7a1d2",
-  "c9aa776c-9cc6-4572-b521-51f2a5873e0d",
-  "52838b0e-1425-4059-8b03-a00ecfdf574a",
-  "077fe87d-6740-486c-9dcd-9a399bc37442",
-  "24e939fa-4e65-4569-a661-a0cd2a1e06c9",
-  "ad9fb871-8f76-48a0-8974-123a73684607",
-  "9affbc2f-8709-4df7-999d-7b6794bfbd35",
-  "2a856e8c-d12b-4b6f-a554-c423b8e8b544"
+  "c9aa776c-9cc6-4572-b521-51f2a5873e0d"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-06.40-trafikolycka-personskada-vallentuna/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.42-sammanfattning-natt-jamtlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.31-sammanfattning-natt-jonkopings-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.31-sammanfattning-natt-sodermanlands-lan/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.47-inbrott-ostersund/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-09.21-stold-sundsvall/",
   "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-10.13-trafikolycka-personskada-enkoping/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.34-arbetsplatsolycka-huddinge/",
-  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-08.56-arbetsplatsolycka-kristinehamn/"
+  "https://polisen.se/aktuellt/handelser/2026/december/9/9-december-07.34-arbetsplatsolycka-huddinge/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2260",
@@ -1031,15 +1031,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797488477.2357001,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797488477.9595556,
-  "https://www.bt.se/rss": 1797490806.02789,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797490807.1759117,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797490808.114638,
-  "https://vallentunanya.se/": 1797490809.3470495,
-  "https://elfsborg.se/feed/": 1797490810.0839694,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797490811.5672257,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797490811.6509483,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797490811.825286,
-  "https://www.dexerto.com/pokemon/feed/": 1797490828.954924
+  "https://www.bt.se/rss": 1797491134.1102407,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797491142.6955457,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797491144.8100789,
+  "https://vallentunanya.se/": 1797491145.8033404,
+  "https://elfsborg.se/feed/": 1797491146.5881147,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797491147.8678262,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797491147.9121804,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797491148.0273597,
+  "https://www.dexerto.com/pokemon/feed/": 1797491168.2527583
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "ff4f0c0e-58ee-496a-8b78-29cd758e5ffc",
