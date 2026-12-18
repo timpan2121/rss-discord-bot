@@ -512,6 +512,7 @@
   "4233c3c7-4b2f-4dbb-b7c6-cf2085c85eb4"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/18/18-december-06.20-stold-malmo/",
   "https://polisen.se/aktuellt/handelser/2026/december/18/18-december-02.17-misshandel-alvdalen/",
   "https://polisen.se/aktuellt/handelser/2026/december/18/18-december-08.13-fylleri-kramfors/",
   "https://polisen.se/aktuellt/handelser/2026/december/18/18-december-08.26-trafikolycka-orebro/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-10.57-inbrott-lulea/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-12.08-trafikolycka-singel-varnamo/",
   "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-10.31-trafikolycka-singel-strangnas/",
-  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-10.24-trafikolycka-singel-gnosjo/",
-  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-10.19-trafikolycka-hoganas/"
+  "https://polisen.se/aktuellt/handelser/2026/december/10/10-december-10.24-trafikolycka-singel-gnosjo/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2260",
@@ -1029,17 +1029,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1797582020.6837115,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797582021.3692508,
-  "https://www.bt.se/rss": 1797585438.0070302,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797585439.1651828,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797585440.1190214,
-  "https://vallentunanya.se/": 1797585440.783931,
-  "https://elfsborg.se/feed/": 1797585441.4481552,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797585442.2301679,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797585442.3184826,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797585442.6766562,
-  "https://www.dexerto.com/pokemon/feed/": 1797585442.9751067
+  "https://eurocop.nu/rss.xml": 1797585746.9757504,
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797585752.8921404,
+  "https://www.bt.se/rss": 1797585763.1637683,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797585763.8292642,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797585766.1678174,
+  "https://vallentunanya.se/": 1797585766.845564,
+  "https://elfsborg.se/feed/": 1797585769.0373652,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797585769.9052343,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797585770.012841,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797585770.4223928,
+  "https://www.dexerto.com/pokemon/feed/": 1797585770.7019107
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "ff4f0c0e-58ee-496a-8b78-29cd758e5ffc",
@@ -1089,6 +1089,7 @@
   "https://www.mitti.se/nyheter/vallentuna-gymnasium-firar-40-ar-vi-har-en-valdigt-karleksfull-skola-6.3.396117.eb65f8ad16"
  ],
  "https://vallentunanya.se/": [
+  "https://vallentunanya.se/nyheter/valkommen-hjalp-till-jul/5301",
   "https://vallentunanya.se/reportage/en-blomstrande-jul/5299",
   "https://vallentunanya.se/nyheter/rekordmaanga-affarsideer-bland-unga-foretagare/5295",
   "https://vallentunanya.se/sport/fraan-vallentunasjons-vak-till-antarktis/5293",
