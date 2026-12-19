@@ -10,6 +10,8 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "8918a864-5f15-4374-84d5-e3209ed3676d",
+  "ae263914-b252-4fab-a41c-ab055602ef89",
   "db7d3285-b727-4961-9270-ca03f231b8e0",
   "975e9684-1150-449d-b889-1a226f2d8eaf",
   "7b4ac360-49aa-4ddc-b1eb-35d65eb1d7b5",
@@ -507,9 +509,7 @@
   "806bb964-88d9-4d32-bff1-73b05cc9693d",
   "c6a30406-11a0-47e8-a7c8-2c2e55f44e25",
   "c20fd00f-3708-4e90-a5cc-84a491613893",
-  "af97352f-ea67-4de1-9e59-b60524722b76",
-  "64e3a6f9-29c4-42f9-9676-498feb5b2ab8",
-  "a1bc5ba8-be79-438b-9c02-885664cc2e5d"
+  "af97352f-ea67-4de1-9e59-b60524722b76"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/19/19-december-14.38-trafikkontroll-jamtlands-lan/",
@@ -1031,15 +1031,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797691440.614545,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797691470.5145872,
-  "https://www.bt.se/rss": 1797692090.420161,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797692091.1065288,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797692091.778095,
-  "https://vallentunanya.se/": 1797692092.3960824,
-  "https://elfsborg.se/feed/": 1797692092.8492928,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797692093.6799545,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797692093.7439306,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797692094.0865293,
-  "https://www.dexerto.com/pokemon/feed/": 1797692094.3706164
+  "https://www.bt.se/rss": 1797692398.1914914,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797692401.4199998,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797692402.0708492,
+  "https://vallentunanya.se/": 1797692403.0331283,
+  "https://elfsborg.se/feed/": 1797692403.4287083,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797692404.4969347,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797692404.649458,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797692404.977443,
+  "https://www.dexerto.com/pokemon/feed/": 1797692405.2255058
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "259ecf2f-495d-46e2-81c2-58feef0df396",
