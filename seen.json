@@ -1014,6 +1014,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-21.33-trafikbrott-linkoping/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
+  "http://www.eurocop.nu/medlem/?n=2261",
   "http://www.eurocop.nu/medlem/?n=2260",
   "http://www.eurocop.nu/medlem/?n=2259",
   "http://www.eurocop.nu/medlem/?n=2258",
@@ -1030,16 +1031,16 @@
  ],
  "_last": {
   "https://eurocop.nu/rss.xml": 1797761539.1504123,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797761110.8621442,
-  "https://www.bt.se/rss": 1797761539.4845722,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797761541.163692,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797761542.8112323,
-  "https://vallentunanya.se/": 1797761543.652452,
-  "https://elfsborg.se/feed/": 1797761544.056702,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797761544.4486074,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797761544.494712,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797761544.9447372,
-  "https://www.dexerto.com/pokemon/feed/": 1797761545.1629965
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797761967.2787337,
+  "https://www.bt.se/rss": 1797761968.6568425,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797761969.1811366,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797761969.7021163,
+  "https://vallentunanya.se/": 1797761970.318576,
+  "https://elfsborg.se/feed/": 1797761970.7238815,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797761971.105875,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797761971.1413875,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797761971.5026026,
+  "https://www.dexerto.com/pokemon/feed/": 1797761971.6914344
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "1741460c-b64a-48f2-9418-d183b492171d",
