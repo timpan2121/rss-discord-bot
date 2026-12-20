@@ -10,6 +10,10 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "6837824a-24ff-4980-a2e7-374fe1c922f5",
+  "00208f31-5c89-4628-a205-784bb4a12a41",
+  "83846a54-0519-429c-9f74-1fea5dc1b36f",
+  "74b27d76-ee9a-411e-888f-a2acdc7c072b",
   "db64029d-116f-4b3e-a59c-a05b74a7ef0a",
   "836a167f-c5ec-41f0-8f36-3e6c80766fd5",
   "25ce5b56-ecf7-4ec1-8f63-151964de272b",
@@ -505,11 +509,7 @@
   "d3336c32-5b97-48a2-a011-501775aab236",
   "56c85d3b-1e29-45eb-b22e-48c46215610e",
   "1b02c2c4-29fe-47fd-a29b-c5c06ec9f1f4",
-  "a8a4dd54-71b3-4c2c-a90b-92867efee294",
-  "a82cd527-a00f-4cdd-9c7f-c118dfd8c24d",
-  "2cae909b-1c28-411c-9d10-6c3cb1f69af1",
-  "4b1fa045-975a-4705-b6e2-daa6a8d44d3d",
-  "b06fd718-6dac-40e4-9605-952995eba4a8"
+  "a8a4dd54-71b3-4c2c-a90b-92867efee294"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-01.59-misshandel-grov-goteborg/",
@@ -1030,16 +1030,16 @@
  ],
  "_last": {
   "https://eurocop.nu/rss.xml": 1797742599.4553776,
-  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797742290.9454343,
-  "https://www.bt.se/rss": 1797742605.5146952,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797742606.1045332,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797742606.7526531,
-  "https://vallentunanya.se/": 1797742607.5354972,
-  "https://elfsborg.se/feed/": 1797742608.0161607,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797742608.728412,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797742608.8149867,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797742609.1549478,
-  "https://www.dexerto.com/pokemon/feed/": 1797742609.3896565
+  "http://eurocop.nu/medlem/lunarcoprss.xml": 1797742913.1088605,
+  "https://www.bt.se/rss": 1797742918.5857694,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797742923.7038553,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797742924.5412114,
+  "https://vallentunanya.se/": 1797742925.2277718,
+  "https://elfsborg.se/feed/": 1797742925.694569,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797742926.5374174,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797742926.6095545,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797742927.0504386,
+  "https://www.dexerto.com/pokemon/feed/": 1797742927.2610717
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "259ecf2f-495d-46e2-81c2-58feef0df396",
