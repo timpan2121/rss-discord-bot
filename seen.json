@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "d322c495-1235-4847-bdb6-ed45c0725701",
   "1c455e99-0f02-477b-93b9-3f4715cb3118",
   "035202d7-6d60-42f6-b770-63efcc141f0a",
   "a993398d-0ea6-4e2f-8fdd-1cccb3769e5a",
@@ -508,10 +509,12 @@
   "bb260cc3-e720-401d-b4d1-7f7d3b38e4b0",
   "7d9788fe-89f6-4dc0-b42f-2ee2963b8cce",
   "4c2cee5a-1e11-4aeb-ad82-512437d9db20",
-  "e05fa2fc-a54b-4cd4-a2ed-402d23e7981a",
-  "d3336c32-5b97-48a2-a011-501775aab236"
+  "e05fa2fc-a54b-4cd4-a2ed-402d23e7981a"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-02.02-misshandel-grov-ystad/",
+  "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-07.15-sammanfattning-natt-varmlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-07.15-sammanfattning-natt-orebro-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-07.15-sammanfattning-natt-dalarnas-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-04.40-stoldinbrott-gavle/",
   "https://polisen.se/aktuellt/handelser/2026/december/20/20-december-07.02-sammanfattning-natt-vastra-gotalands-lan/",
@@ -1008,10 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-14.18-trafikolycka-astorp/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-14.55-brand-lulea/",
   "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-14.23-motorfordon-antraffat-stulet-kiruna/",
-  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-14.43-trafikolycka-ornskoldsvik/",
-  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-15.47-brand-nassjo/",
-  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-11.11-stold-skelleftea/",
-  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-14.57-trafikolycka-nordmaling/"
+  "https://polisen.se/aktuellt/handelser/2026/december/11/11-december-14.43-trafikolycka-ornskoldsvik/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2260",
@@ -1029,17 +1029,17 @@
   "http://www.eurocop.nu/medlem/?n=2248"
  ],
  "_last": {
-  "https://eurocop.nu/rss.xml": 1797746971.8929205,
+  "https://eurocop.nu/rss.xml": 1797747602.1661284,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797747285.4116962,
-  "https://www.bt.se/rss": 1797747290.950758,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797747291.6498249,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797747294.784067,
-  "https://vallentunanya.se/": 1797747295.5646849,
-  "https://elfsborg.se/feed/": 1797747295.9595306,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797747296.725898,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797747297.269652,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797747297.6372957,
-  "https://www.dexerto.com/pokemon/feed/": 1797747297.838679
+  "https://www.bt.se/rss": 1797747603.0682113,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797747604.9706285,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797747609.6006398,
+  "https://vallentunanya.se/": 1797747610.4420156,
+  "https://elfsborg.se/feed/": 1797747610.9979837,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797747611.7972155,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797747611.9362607,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797747612.2748578,
+  "https://www.dexerto.com/pokemon/feed/": 1797747612.4802735
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "259ecf2f-495d-46e2-81c2-58feef0df396",
