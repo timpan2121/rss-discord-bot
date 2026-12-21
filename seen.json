@@ -512,6 +512,7 @@
   "ba3bcf12-f772-4591-b016-890d72147d1f"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-17.18-trafikolycka-vilt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-16.28-trafikolycka-solleftea/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-14.26-fylleri-skelleftea/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-16.27-trafikolycka-malmo/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-07.36-sammanfattning-natt-orebro-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-07.35-sammanfattning-natt-dalarnas-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-02.56-misshandel-vasteras/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-05.17-stoldinbrott-vasteras/",
-  "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-07.21-sammanfattning-natt-norrbottens-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-05.17-stoldinbrott-vasteras/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2262",
@@ -1033,15 +1033,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797867776.8047838,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797867777.69448,
-  "https://www.bt.se/rss": 1797869922.3229547,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797869923.3244514,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797869924.237991,
-  "https://vallentunanya.se/": 1797869926.0484004,
-  "https://elfsborg.se/feed/": 1797869926.7955277,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797869927.4840086,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797869927.7639923,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797869927.8872197,
-  "https://www.dexerto.com/pokemon/feed/": 1797869928.0709548
+  "https://www.bt.se/rss": 1797870350.4057238,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797870351.4062705,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797870353.6192842,
+  "https://vallentunanya.se/": 1797870355.2837248,
+  "https://elfsborg.se/feed/": 1797870356.0296907,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797870356.5600688,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797870356.8305871,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797870356.9388711,
+  "https://www.dexerto.com/pokemon/feed/": 1797870357.1225636
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "77bc04a1-0d75-466c-86f6-cf1ff4cd1852",
