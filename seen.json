@@ -512,6 +512,14 @@
   "d47cdbd4-88e4-4e2b-92bf-52a2c118e1a0"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-07.01-sammanfattning-natt-jamtlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-05.53-brand-grums/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-07.00-sammanfattning-kvall-och-natt-hallands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-07.00-sammanfattning-natt-varmlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-072.00-sammanfattning-kvall-och-natt-vastra-gotalands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-07.00-sammanfattning-natt-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-07.00-sammanfattning-natt-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-06.58-sammanfattning-natt-vasternorrlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-06.49-sammanfattning-natt-vasterbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-01.18-misshandel-kristianstad/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-05.41-trafikolycka-helsingborg/",
@@ -1003,15 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-12.37-trafikhinder-ornskoldsvik/",
   "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-13.12-trafikkontroll-jamtlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-12.58-brand-monsteras/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-11.37-brand-hallsberg/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-10.26-rattfylleri-kiruna/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-11.45-trafikkontroll-vasternorrlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-11.14-trafikolycka-skelleftea/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-10.46-brand-nacka/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-08.06-brand-jokkmokk/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-10.24-trafikkontroll-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-10.11-trafikkontroll-norrbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-07.43-fylleri-ostersund/"
+  "https://polisen.se/aktuellt/handelser/2026/december/12/12-december-11.37-brand-hallsberg/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2262",
@@ -1033,15 +1033,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797829559.9514458,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797829580.9288511,
-  "https://www.bt.se/rss": 1797832702.4643335,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797832703.504047,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797832704.469415,
-  "https://vallentunanya.se/": 1797832705.4089198,
-  "https://elfsborg.se/feed/": 1797832706.2276933,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797832707.3380117,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797832707.545786,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797832707.6973429,
-  "https://www.dexerto.com/pokemon/feed/": 1797832707.9769502
+  "https://www.bt.se/rss": 1797833012.67067,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797833013.7345788,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797833024.9783723,
+  "https://vallentunanya.se/": 1797833025.9817138,
+  "https://elfsborg.se/feed/": 1797833026.7274399,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797833027.9596944,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797833028.2013092,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797833028.3532488,
+  "https://www.dexerto.com/pokemon/feed/": 1797833028.5588026
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "1741460c-b64a-48f2-9418-d183b492171d",
