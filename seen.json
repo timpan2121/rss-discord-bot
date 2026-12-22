@@ -10,6 +10,12 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "65d7d82d-7f86-4747-a8f9-e109f52ad874",
+  "0bc884ac-ea2a-42b0-8cc2-698ae6009b5a",
+  "6588a992-4419-42a9-8eb1-52799bc0a915",
+  "815ddc5e-0120-47fd-ae9f-9feb83a25736",
+  "46c4b8ce-6131-4227-b285-fda289dbdca7",
+  "1a563c4f-e827-4677-9253-0fe865dfdca0",
   "2b248724-747e-49b6-97d1-756193cea27e",
   "fae01599-8c2d-4214-af95-dfe278c51316",
   "f55f49e0-f786-4aa2-8eab-0b243cc88fee",
@@ -503,15 +509,10 @@
   "5e363c8d-3835-464c-b15f-48d35dd12f68",
   "757a0e07-5f1b-4e63-8182-b45fab5fe880",
   "de9d0257-c23d-4ec4-b8de-15c1218ad171",
-  "f723c7b5-06c8-4f4f-b620-6d42b326dec8",
-  "8c0e6915-1da4-44fc-bb29-a589e95a76ed",
-  "37e2f18c-86c0-4e1c-9a28-7f6da8442dd8",
-  "fb37c353-d902-4e0e-840f-f612bbf1c0ad",
-  "44e91180-c9fd-4b7d-9a9d-adf012a36619",
-  "ce7ad1be-228f-426c-9a19-ed0362319e7f",
-  "7e8fb5a4-31bd-4ec5-a89f-984b270a07f5"
+  "f723c7b5-06c8-4f4f-b620-6d42b326dec8"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-00.36-misshandel-vastervik/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-23.59-trafikolycka-ystad/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-22.35-olaga-intrang-osby/",
   "https://polisen.se/aktuellt/handelser/2026/december/21/21-december-20.35-brand-orebro/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-13.03-ran-varberg/",
   "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-13.30-trafikolycka-lulea/",
   "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-14.01-trafikkontroll-jamtlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-11.45-skadegorelse-sundsvall/",
-  "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-13.19-trafikkontroll-norrbottens-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/december/13/13-december-11.45-skadegorelse-sundsvall/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2262",
@@ -1033,15 +1033,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797916675.3510802,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797916676.1152294,
-  "https://www.bt.se/rss": 1797917298.5406566,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797917301.3513756,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797917302.341261,
-  "https://vallentunanya.se/": 1797917303.2677958,
-  "https://elfsborg.se/feed/": 1797917304.0191174,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797917304.5468848,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797917304.5991426,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797917304.7217803,
-  "https://www.dexerto.com/pokemon/feed/": 1797917304.9342453
+  "https://www.bt.se/rss": 1797917610.8295288,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797917619.2883937,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797917621.4331737,
+  "https://vallentunanya.se/": 1797917622.2365673,
+  "https://elfsborg.se/feed/": 1797917622.98492,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797917623.5082302,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797917623.56027,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797917623.6820593,
+  "https://www.dexerto.com/pokemon/feed/": 1797917623.9350588
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "77bc04a1-0d75-466c-86f6-cf1ff4cd1852",
