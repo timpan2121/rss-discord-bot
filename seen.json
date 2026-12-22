@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "b4aecf46-52fc-4c04-ab87-4b11dfc6b21a",
   "30a6d55f-19f0-4990-ae24-84a9d64763bb",
   "2aa1f54c-8c83-4661-b8f8-0d7d59376752",
   "c1c18be6-98c5-4ced-98d0-7ba0e2790d49",
@@ -508,8 +509,7 @@
   "a45d9faa-69da-4545-8925-4bc947464aab",
   "ae14d817-f6a8-4900-a039-c8b479c21f05",
   "5e3fb312-9171-4903-ba12-164d81b177f5",
-  "300b1385-fe77-4cc9-a8d3-b4e208aa9a1e",
-  "87a0fc67-6457-4a46-9270-84c1f8c3d68d"
+  "300b1385-fe77-4cc9-a8d3-b4e208aa9a1e"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-11.36-rattfylleri-torsby/",
@@ -1033,15 +1033,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1797935426.7067106,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1797935427.4799063,
-  "https://www.bt.se/rss": 1797937326.8017967,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797937327.8427129,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797937329.962664,
-  "https://vallentunanya.se/": 1797937330.914234,
-  "https://elfsborg.se/feed/": 1797937331.6487765,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1797937332.8312285,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797937332.948658,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797937333.1340137,
-  "https://www.dexerto.com/pokemon/feed/": 1797937333.3626354
+  "https://www.bt.se/rss": 1797937638.6093428,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1797937640.723827,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1797937641.7341363,
+  "https://vallentunanya.se/": 1797937642.8395786,
+  "https://elfsborg.se/feed/": 1797937643.5094318,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1797937646.0024865,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1797937646.0993001,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1797937646.2618568,
+  "https://www.dexerto.com/pokemon/feed/": 1797937646.482211
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "77bc04a1-0d75-466c-86f6-cf1ff4cd1852",
@@ -1220,6 +1220,7 @@
   "https://vallentunanya.se/sport/ny-sportchef-utan-stora-plaanboken/5186"
  ],
  "https://elfsborg.se/feed/": [
+  "https://elfsborg.se/?p=71797",
   "https://elfsborg.se/?p=71787",
   "https://elfsborg.se/?p=71780",
   "https://elfsborg.se/?p=71774",
