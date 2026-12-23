@@ -512,6 +512,11 @@
   "7a5d5188-811c-41ef-839e-8a7921ffc2c3"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-dalarnas-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-orebro-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-vastra-gotalands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-varmlands-lan/",
+  "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-07.00-sammanfattning-natt-hallands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-22.48-rattfylleri-ljungby/",
   "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-22.47-rattfylleri-vimmerby/",
   "https://polisen.se/aktuellt/handelser/2026/december/23/23-december-04.29-misshandel-malmo/",
@@ -1006,12 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/15/15-december-07.00-sammanfattning-natt-orebro-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/15/15-december-07.00-sammanfattning-natt-dalarnas-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/15/15-december-07.00-sammanfattning-natt-varmlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/14/14-december-23.24-misshandel-orkelljunga/",
-  "https://polisen.se/aktuellt/handelser/2026/december/15/15-december-00.26-rattfylleri-markaryd/",
-  "https://polisen.se/aktuellt/handelser/2026/december/15/15-december-01.12-brand-hultsfred/",
-  "https://polisen.se/aktuellt/handelser/2026/december/14/14-december-18.40-trafikolycka-smitning-fran-sundbyberg/",
-  "https://polisen.se/aktuellt/handelser/2026/december/14/14-december-19.54-misshandel-huddinge/",
-  "https://polisen.se/aktuellt/handelser/2026/december/14/14-december-19.23-stold-umea/"
+  "https://polisen.se/aktuellt/handelser/2026/december/14/14-december-23.24-misshandel-orkelljunga/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2262",
@@ -1033,15 +1033,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1798003565.178606,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1798003585.6473773,
-  "https://www.bt.se/rss": 1798005489.2120078,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798005490.2722466,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798005491.6891317,
-  "https://vallentunanya.se/": 1798005492.7120502,
-  "https://elfsborg.se/feed/": 1798005493.3193824,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1798005494.4311278,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798005494.6720157,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798005494.8886473,
-  "https://www.dexerto.com/pokemon/feed/": 1798005495.164864
+  "https://www.bt.se/rss": 1798005800.0168047,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798005800.9600465,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798005808.5641742,
+  "https://vallentunanya.se/": 1798005809.466505,
+  "https://elfsborg.se/feed/": 1798005810.30434,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1798005811.4458702,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798005811.5202217,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798005811.742829,
+  "https://www.dexerto.com/pokemon/feed/": 1798005811.977894
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "ee44f21c-74c5-4210-b859-47b57c53d233",
