@@ -512,6 +512,7 @@
   "93daf925-f4a8-4d40-8967-b5561ec116eb"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.55-narkotikabrott-ornskoldsvik/",
   "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-09.12-fylleri-gavleborgs-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.18-sammanfattning-natt-vasterbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-08.18-sammanfattning-natt-vasternorrlands-lan/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.31-sammanfattning-natt-ostergotlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.26-sammanfattning-natt-vasterbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/16/16-december-22.34-stoldinbrott-vasteras/",
-  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.15-sammanfattning-natt-vasterbottens-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.10-sammanfattning-kvall-och-natt-varmlands-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/december/17/17-december-07.15-sammanfattning-natt-vasterbottens-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2262",
@@ -1033,15 +1033,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1798274379.950784,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1798274380.7893243,
-  "https://www.bt.se/rss": 1798276558.6034527,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798276560.8015044,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798276561.7819693,
-  "https://vallentunanya.se/": 1798276562.791059,
-  "https://elfsborg.se/feed/": 1798276563.4690657,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1798276563.989054,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798276564.0387957,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798276564.1455803,
-  "https://www.dexerto.com/pokemon/feed/": 1798276569.7179291
+  "https://www.bt.se/rss": 1798276875.8626394,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798276876.7252924,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798276878.9768085,
+  "https://vallentunanya.se/": 1798276880.1253974,
+  "https://elfsborg.se/feed/": 1798276880.8949385,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1798276881.4235966,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798276881.4763231,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798276881.5849047,
+  "https://www.dexerto.com/pokemon/feed/": 1798276883.1208405
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "27e739d5-3148-43f5-aa2b-4925f3152ef2",
@@ -1379,6 +1379,7 @@
   "157112"
  ],
  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": [
+  "CBMiiAFBVV95cUxPVmgzNDJaZG1aUXZRQVJBeHVmM2NONXBBVWVaOXFOcEhJUmJ5TThRclA2ejZIZHVVdFM3d21CN29UalJxcXprbEhEY0ViME1kTHhnQVpWcEZ4TDVXcVgxX2dfazY4cC1pdHlGTGNaSW85Z0ItRG9NaVNvTWFPWHNYVVdIOWZ2MDk40gGOAUFVX3lxTFBkeFJoUC1NX2xlRDh2RVdEdEpubEtNSjZaMmIxR0RSVEFJNDBMajFSdnloV0RHN3dQdHowY2xvbUhXMk0wem81V19jWmo1TXNMQzMtVklzMVpOdHBsYk9qemY3S3VwOXgyVnR1bUZ0YVR3NTk2RldaZHJwSk9CQm9qQXhYYkY4ZlNHM1JRR0E",
   "CBMipAFBVV95cUxQY3FjOUMwWDAyNFBEVzVjcjJvQlhLcnJYNlJSdkRNeDR4MVNmTGxoYU9sWk52MFRSTnBSU1JWcDRzVnVWVjNQUlNaMWJ5aG5Ub3lULWhLaWVGZG52Q3owN3YxU29lYVVRRWdqc2pYTnRKQ2VMNkZXRXp4NnByQklyZTVSQXBuaGIyS3Z2aWlLaTZlZ2FnRGpIMHl4OTJMMmdQalJjRw",
   "CBMigwFBVV95cUxOMWc0Mkkyem1nTko5dE83RGlEZm9nbllyOXNhZk5hM3UtaUo0bkpwTmFLMHhRM1p4aTdWVjV4cXRMUnlkd01VTlNKbTFwb3RDc3NjWGFMeElXdTBUN3duZU1ndXMyXzM1ZGx6RUc1T1VhQjZZWkk2ME9sc1ZFd24zd2lGSQ",
   "CBMioAFBVV95cUxNRDNkRDZoOUVRa2F0MkJwMksxVUFySEtCSHZIWjJ4aUJPLTBldV9yY0ZKb2pQZGtybHhzdGpsUlFqVm0xYV96bzRpOWdrb2djcG04TUQyYjEyckk1SnJKNndONDRBUzl3N2JOOVVqMmh5cGdoaWM1YVplQU8tSTEzY2ZoUHdmaVBaMHowRDdBWURUNUdQVi0wNm9QRmpmRUct",
