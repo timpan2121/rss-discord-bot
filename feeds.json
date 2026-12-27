@@ -38,7 +38,8 @@
       "Övrigt,[^|]*\\|.*presstalesperson",
       "ingen presstalesperson",
       ",\\s*Sammanfattning [^,]*,"
-    ]
+    ],
+    "fulltext_class": "text-body editorial-html"
   },
   {
     "name": "Mitti Vallentuna",
