@@ -5,7 +5,7 @@ import email.utils, datetime, json, os, time, html, re, urllib.request, urllib.e
 import xml.etree.ElementTree as ET
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) rss-discord-bot"
-MAX_PER_RUN = 10
+MAX_PER_RUN = 30
 KEEP = 500
 RAW = "https://raw.githubusercontent.com/" + os.environ.get("GITHUB_REPOSITORY", "timpan2121/rss-discord-bot") + "/main/"
 
@@ -145,7 +145,7 @@ def main():
         if old is None:  # första körningen: posta bara de 3 senaste
             old = [i["id"] for i in items[3:]][:KEEP]
             print(f"[{f['name']}] första körning, postar 3 senaste")
-        new = [i for i in items if i["id"] not in old][:MAX_PER_RUN]
+        new = [i for i in items if i["id"] not in old][-MAX_PER_RUN:]  # äldsta först vid stora omgångar
         for i in reversed(new):
             try:
                 if i.get("html"): enrich(i)
