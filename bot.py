@@ -90,6 +90,16 @@ def iso(d):
     if t.tzinfo is None: t = t.replace(tzinfo=datetime.timezone.utc)
     return t.astimezone(datetime.timezone.utc).isoformat()
 
+def fulltext(item, cls):
+    """Hämta brödtexten ur <div class="cls"> på artikelns sida och lägg den efter ingressen."""
+    page = fetch(item["link"]).decode("utf-8", "replace")
+    m = re.search(r'<div class="' + re.escape(cls) + r'">(.*?)</div>', page, re.S)
+    if not m: return
+    body = clean(m.group(1))
+    if body and body not in clean(item["summary"]):
+        lead = clean(item["summary"])
+        item["summary"] = (f"**{lead}**\n\n" if lead else "") + body
+
 def post(webhook, feed_name, item, color=None, label=None, avatar=None):
     embed = {"title": clean(item["title"], 250) or "(utan rubrik)", "description": clean(item["summary"])}
     if color: embed["color"] = int(color.lstrip("#"), 16)
@@ -139,6 +149,9 @@ def main():
         for i in reversed(new):
             try:
                 if i.get("html"): enrich(i)
+                if f.get("fulltext_class"):
+                    try: fulltext(i, f["fulltext_class"])
+                    except Exception as e: print(f"[{f['name']}] fulltext misslyckades: {e}")
                 post(hook, f["name"], i, f.get("color"), f.get("label"), f.get("avatar"))
             except Exception as e:
                 print(f"[{f['name']}] post misslyckades: {e}"); break
