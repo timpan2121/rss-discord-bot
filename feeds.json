@@ -36,7 +36,8 @@
     "avatar": "avatars/polisen.png",
     "exclude": [
       "Övrigt,[^|]*\\|.*presstalesperson",
-      "ingen presstalesperson"
+      "ingen presstalesperson",
+      ",\\s*Sammanfattning [^,]*,"
     ]
   },
   {
