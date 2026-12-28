@@ -10,6 +10,10 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "13f984c7-71e0-4ff1-a6d5-4e2cfbee885e",
+  "f5e3652d-9a73-4144-9dbf-b167961410c9",
+  "915d9553-2b0e-4fa4-987d-4a77ea6d735c",
+  "e8b01be9-6436-4bae-ab47-acbc96c9595c",
   "e632f010-1013-434b-a08c-d942928ab79c",
   "f6c17ba9-ffa3-49e5-813c-0ef00ef4bdd2",
   "598732f0-d45b-4357-a6e8-be6d61895373",
@@ -505,11 +509,7 @@
   "05b5e49e-ab54-4eb1-9a2d-bc83d5bab814",
   "944bfb50-3d6e-4c3f-a717-ef3663be6edc",
   "7e6e6759-07e9-4867-8a6a-bde173e237be",
-  "225f9314-877c-4b9f-89fd-39e27d3b7eb0",
-  "930a1a57-4532-4550-96a7-8cc473df8271",
-  "73d74575-efca-4f34-b1d9-25fbca6818d8",
-  "e12bbdd7-65eb-45b9-8056-25800cd83e49",
-  "116c8cbe-afff-4f59-9203-a7f4273690f7"
+  "225f9314-877c-4b9f-89fd-39e27d3b7eb0"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/28/28-december-07.29-rattfylleri-ornskoldsvik/",
@@ -1034,15 +1034,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1798445811.8048913,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1798445836.842324,
-  "https://www.bt.se/rss": 1798446485.773559,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798446486.7902825,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798446487.8151217,
-  "https://vallentunanya.se/": 1798446488.778251,
-  "https://elfsborg.se/feed/": 1798446489.5707467,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1798446490.9168096,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798446491.1285095,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798446491.345649,
-  "https://www.dexerto.com/pokemon/feed/": 1798446491.6011713
+  "https://www.bt.se/rss": 1798446796.9826677,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798446802.7181191,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798446803.7590275,
+  "https://vallentunanya.se/": 1798446804.730064,
+  "https://elfsborg.se/feed/": 1798446805.3672483,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1798446806.5139046,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798446806.630953,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798446806.8802354,
+  "https://www.dexerto.com/pokemon/feed/": 1798446807.1286144
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "44eab7ef-02dc-408d-a8ca-0cab68cf7ced",
