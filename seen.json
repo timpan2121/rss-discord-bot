@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "064cf2ce-877e-4a55-9bb9-0b95d74573d3",
   "e82118c8-fd61-4d3d-9364-3cbcfeb6c9e7",
   "67c7cbd7-1b35-466d-8345-120f28b5d5bf",
   "d99cce55-365f-4242-9ed7-b65f7eefa9f4",
@@ -508,8 +509,7 @@
   "ea384ed9-755b-4d4d-94e2-ee05cff21435",
   "6e350977-6755-4983-8b0a-7f63fc6f2ca9",
   "c85f8039-2495-4a6c-8ac1-00eda889a901",
-  "bf3370b4-42ff-413d-ac9f-1ec0dc1c567c",
-  "becb44c7-60c1-400f-9565-28c068179214"
+  "bf3370b4-42ff-413d-ac9f-1ec0dc1c567c"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
   "https://polisen.se/aktuellt/handelser/2026/december/29/29-december-18.38-misshandel-grov-munkedal/",
@@ -1034,15 +1034,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1798589841.8066187,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1798589862.69454,
-  "https://www.bt.se/rss": 1798591130.9622364,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798591131.7735314,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798591132.8271601,
-  "https://vallentunanya.se/": 1798591133.7146356,
-  "https://elfsborg.se/feed/": 1798591134.3593388,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1798591135.438067,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798591135.64805,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798591135.9602914,
-  "https://www.dexerto.com/pokemon/feed/": 1798591136.24664
+  "https://www.bt.se/rss": 1798591441.0245895,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798591443.2374208,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798591444.162924,
+  "https://vallentunanya.se/": 1798591444.957639,
+  "https://elfsborg.se/feed/": 1798591445.6703389,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1798591446.72818,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798591446.979682,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798591447.321678,
+  "https://www.dexerto.com/pokemon/feed/": 1798591447.6119456
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "a745217c-8698-42d8-b8d6-d2af658aaa8d",
