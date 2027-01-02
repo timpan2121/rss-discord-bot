@@ -10,6 +10,7 @@
   "http://www.eurocop.nu/?n=1488"
  ],
  "https://www.bt.se/rss": [
+  "b5304727-bd9b-486d-b00c-196b546a0d32",
   "e3159948-c222-4484-85d0-ad3fcd53f7b1",
   "eee6895c-9db3-4b84-87c4-ed026c29f94b",
   "bf07bc8c-e95e-47d9-b5a4-e67832c18a47",
@@ -508,10 +509,10 @@
   "ec16441a-7025-443e-8e59-e84315aa22eb",
   "0144bedc-d493-48c3-a0d1-c0919102b7fd",
   "a6394b68-1958-44fc-8538-49a54e8a7795",
-  "51f7bd01-5174-4f49-b3e2-cffd75e99a10",
-  "b4074bdd-4b7f-4014-a867-eb7854f24873"
+  "51f7bd01-5174-4f49-b3e2-cffd75e99a10"
  ],
  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": [
+  "https://polisen.se/aktuellt/handelser/2027/januari/2/2-januari-10.56-narkotikabrott-sundsvall/",
   "https://polisen.se/aktuellt/handelser/2027/januari/2/2-januari-10.56-trafikolycka-ornskoldsvik/",
   "https://polisen.se/aktuellt/handelser/2027/januari/2/2-januari-12.09-trafikolycka-singel-habo/",
   "https://polisen.se/aktuellt/handelser/2027/januari/2/2-januari-11.11-rattfylleri-sundsvall/",
@@ -1010,8 +1011,7 @@
   "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-07.24-sammanfattning-natt-norrbottens-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-07.22-sammanfattning-natt-jamtlands-lan/",
   "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-07.12-sammanfattning-natt-varmlands-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-07.11-sammanfattning-natt-orebro-lan/",
-  "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-07.10-sammanfattning-natt-dalarnas-lan/"
+  "https://polisen.se/aktuellt/handelser/2026/december/22/22-december-07.11-sammanfattning-natt-orebro-lan/"
  ],
  "http://eurocop.nu/medlem/lunarcoprss.xml": [
   "http://www.eurocop.nu/medlem/?n=2264",
@@ -1035,15 +1035,15 @@
  "_last": {
   "https://eurocop.nu/rss.xml": 1798889921.8934252,
   "http://eurocop.nu/medlem/lunarcoprss.xml": 1798889947.2877033,
-  "https://www.bt.se/rss": 1798891198.8953001,
-  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798891199.7072318,
-  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798891204.7882535,
-  "https://vallentunanya.se/": 1798891206.2486658,
-  "https://elfsborg.se/feed/": 1798891206.9480586,
-  "https://bollsvenskan.se/feed/if-elfsborg": 1798891207.9654171,
-  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798891208.3509402,
-  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798891208.723305,
-  "https://www.dexerto.com/pokemon/feed/": 1798891209.0465095
+  "https://www.bt.se/rss": 1798891514.8945053,
+  "https://polisen.se/aktuellt/rss/hela-landet/handelser-i-hela-landet/": 1798891517.1479306,
+  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": 1798891519.7392824,
+  "https://vallentunanya.se/": 1798891520.5856564,
+  "https://elfsborg.se/feed/": 1798891521.156794,
+  "https://bollsvenskan.se/feed/if-elfsborg": 1798891523.421803,
+  "https://www.pokebeach.com/forums/forums/-/index.rss": 1798891523.6070278,
+  "https://news.google.com/rss/search?q=%22Pok%C3%A9mon+Center%22+(pre-order+OR+restock+OR+release+OR+drop)+when:2d&hl=en-GB&gl=GB&ceid=GB:en": 1798891523.9353025,
+  "https://www.dexerto.com/pokemon/feed/": 1798891524.1984258
  },
  "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c": [
   "ad25bf45-6d25-433d-8b75-f7adee86289d",
@@ -1233,6 +1233,7 @@
   "https://vallentunanya.se/sport/ny-sportchef-utan-stora-plaanboken/5186"
  ],
  "https://elfsborg.se/feed/": [
+  "https://elfsborg.se/?p=71861",
   "https://elfsborg.se/?p=71854",
   "https://elfsborg.se/?p=71849",
   "https://elfsborg.se/?p=71842",
